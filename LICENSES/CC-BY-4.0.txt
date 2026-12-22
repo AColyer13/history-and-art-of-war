@@ -1,0 +1,7 @@
+Creative Commons Attribution 4.0 International
+
+Cliopatria data used by this site is licensed under CC BY 4.0.
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+You must give appropriate credit, provide a link to the license, and indicate if changes were made.
+This repository’s changes are described in data/SOURCES.md.
