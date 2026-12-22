@@ -1,0 +1,4634 @@
+[
+  {
+    "id": "narmer-unification",
+    "title": "Unification traditions of early Egypt",
+    "start": -3100,
+    "end": -3100,
+    "kind": "empire",
+    "region": "Africa",
+    "place": "Nile valley, Egypt",
+    "lat": 26.0,
+    "lon": 32.0,
+    "summary": "Later Egyptian king lists and the Narmer Palette are used to date the joining of Upper and Lower Egypt to about this period. The fighting behind that tradition is poorly documented. Treat the year as a conventional marker, not a battle date.",
+    "cost": "Human cost is unknown. Early royal art already shows bound captives, which later courts treated as a sign of victory.",
+    "noteworthy": true,
+    "causes": [],
+    "foreshadows": [
+      {
+        "year": -1274,
+        "id": "kadesh",
+        "note": "Later outcome: Egyptian and Hittite chariot armies would meet at Kadesh in a much better documented battle."
+      }
+    ],
+    "sources": [
+      "Narmer Palette; Egyptian king lists; standard Egyptological chronologies"
+    ]
+  },
+  {
+    "id": "akkad-sargon",
+    "title": "Sargon of Akkad’s conquests",
+    "start": -2334,
+    "end": -2279,
+    "kind": "empire",
+    "region": "Middle East",
+    "place": "Mesopotamia",
+    "lat": 33.1,
+    "lon": 44.4,
+    "summary": "Sargon of Akkad is credited with conquering Sumerian city-states and building one of the first territorial empires in Mesopotamia. The dates follow the middle chronology and are approximate.",
+    "cost": "City sieges and deportations are recorded in later copies of royal inscriptions. Exact losses are unknown.",
+    "noteworthy": true,
+    "causes": [],
+    "foreshadows": [
+      {
+        "year": -612,
+        "id": "nineveh-fall",
+        "note": "Later outcome: later Mesopotamian empires, including Assyria, would claim the same river lands until Nineveh fell."
+      }
+    ],
+    "sources": [
+      "Sargon inscriptions in later copies; Mesopotamian king lists"
+    ]
+  },
+  {
+    "id": "kadesh",
+    "title": "Battle of Kadesh",
+    "start": -1274,
+    "end": -1274,
+    "kind": "battle",
+    "region": "Middle East",
+    "place": "Kadesh, on the Orontes",
+    "lat": 34.56,
+    "lon": 36.52,
+    "summary": "Ramesses II of Egypt and Muwatalli II of Hatti fought near Kadesh. Egyptian reliefs claim victory; the later treaty suggests a stalemate. Both sides used large chariot forces.",
+    "cost": "Losses are not reliably counted. The campaign strained both kingdoms and ended in a famous surviving peace treaty.",
+    "noteworthy": true,
+    "causes": [],
+    "foreshadows": [
+      {
+        "year": -1259,
+        "id": "egypt-hatti-treaty",
+        "note": "Later outcome: Egypt and Hatti concluded a peace treaty a few years later, one of the oldest surviving diplomatic texts."
+      }
+    ],
+    "sources": [
+      "Egyptian Kadesh inscriptions; Hittite texts; the Egyptian-Hittite treaty"
+    ]
+  },
+  {
+    "id": "egypt-hatti-treaty",
+    "title": "Egyptian–Hittite peace treaty",
+    "start": -1259,
+    "end": -1259,
+    "kind": "treaty",
+    "region": "Middle East",
+    "place": "Egypt and Hatti",
+    "lat": 30.0,
+    "lon": 31.2,
+    "summary": "Ramesses II and Hattusili III agreed a treaty of peace, alliance, and extradition. Copies survive in Egyptian and Hittite versions.",
+    "cost": "The treaty paused a costly frontier war. It did not end violence in the wider region.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": -1274,
+        "id": "kadesh",
+        "note": "The Kadesh campaign left both sides short of a decisive win."
+      }
+    ],
+    "foreshadows": [
+      {
+        "year": -1200,
+        "id": "bronze-collapse",
+        "note": "Later outcome: within decades the eastern Mediterranean palace system entered the crisis historians call the Late Bronze Age collapse."
+      }
+    ],
+    "sources": [
+      "Egyptian-Hittite treaty texts"
+    ]
+  },
+  {
+    "id": "bronze-collapse",
+    "title": "Late Bronze Age collapse in the eastern Mediterranean",
+    "start": -1200,
+    "end": -1150,
+    "kind": "empire",
+    "region": "Middle East",
+    "place": "Eastern Mediterranean",
+    "lat": 35.0,
+    "lon": 33.0,
+    "summary": "Palace centers in Greece, Anatolia, the Levant, and Cyprus were destroyed or abandoned. Egypt survived in weakened form. Causes proposed include war, migration, drought, and systems failure. No single explanation is settled.",
+    "cost": "Cities burned and trade networks broke. Population and literacy fell in several regions.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": -1259,
+        "id": "egypt-hatti-treaty",
+        "note": "The great-power treaty system of the 13th century BCE did not survive the following crisis."
+      }
+    ],
+    "foreshadows": [
+      {
+        "year": -612,
+        "id": "nineveh-fall",
+        "note": "Later outcome: new states, including Israel, Phoenician cities, and later Assyria, rose in the political space left behind."
+      }
+    ],
+    "sources": [
+      "Archaeological destruction layers; Egyptian and Ugaritic texts; scholarly syntheses of the collapse"
+    ]
+  },
+  {
+    "id": "zhou-shang",
+    "title": "Zhou conquest of Shang",
+    "start": -1046,
+    "end": -1046,
+    "kind": "empire",
+    "region": "East Asia",
+    "place": "Muye, near the Yellow River",
+    "lat": 35.6,
+    "lon": 114.2,
+    "summary": "The Zhou, under King Wu, defeated the Shang at Muye according to later Chinese tradition. The year 1046 BCE is a commonly used date; other chronologies differ.",
+    "cost": "The conquest replaced one royal house with another and was later justified as a change of Heaven’s mandate.",
+    "noteworthy": true,
+    "causes": [],
+    "foreshadows": [
+      {
+        "year": -221,
+        "id": "qin-unification",
+        "note": "Later outcome: after centuries of Zhou fragmentation, Qin would unify the Chinese states."
+      }
+    ],
+    "sources": [
+      "Shiji; Western Zhou bronze inscriptions; Xia-Shang-Zhou Chronology Project discussions"
+    ]
+  },
+  {
+    "id": "nineveh-fall",
+    "title": "Fall of Nineveh",
+    "start": -612,
+    "end": -612,
+    "kind": "battle",
+    "region": "Middle East",
+    "place": "Nineveh",
+    "lat": 36.36,
+    "lon": 43.15,
+    "summary": "A coalition including Babylonians and Medes took the Assyrian capital. Assyrian power, which had rested on siegecraft, deportation, and terror, collapsed within a few years.",
+    "cost": "Assyrian cities were sacked. Subject peoples had already paid heavily in tribute and forced resettlement.",
+    "noteworthy": true,
+    "causes": [],
+    "foreshadows": [
+      {
+        "year": -539,
+        "id": "cyrus-babylon",
+        "note": "Later outcome: Babylon’s successor empire itself fell to Cyrus of Persia in 539 BCE."
+      }
+    ],
+    "sources": [
+      "Babylonian chronicles; later Greek accounts"
+    ]
+  },
+  {
+    "id": "cyrus-babylon",
+    "title": "Cyrus takes Babylon",
+    "start": -539,
+    "end": -539,
+    "kind": "empire",
+    "region": "Middle East",
+    "place": "Babylon",
+    "lat": 32.54,
+    "lon": 44.42,
+    "summary": "Cyrus II of Persia took Babylon. The Cyrus Cylinder presents him as a restorer of cults; the military campaign is also recorded in the Nabonidus Chronicle.",
+    "cost": "The city changed hands with less destruction than some earlier sieges, but Persian rule still rested on force and tribute.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": -612,
+        "id": "nineveh-fall",
+        "note": "Babylon had risen as Assyria fell."
+      }
+    ],
+    "foreshadows": [
+      {
+        "year": -480,
+        "id": "xerxes-greece",
+        "note": "Later outcome: the Persian Empire later invaded Greece, opening the Persian Wars."
+      }
+    ],
+    "sources": [
+      "Nabonidus Chronicle; Cyrus Cylinder; Herodotus"
+    ]
+  },
+  {
+    "id": "marathon",
+    "title": "Battle of Marathon",
+    "start": -490,
+    "end": -490,
+    "kind": "battle",
+    "region": "Europe",
+    "place": "Marathon, Greece",
+    "lat": 38.15,
+    "lon": 23.96,
+    "summary": "An Athenian-led Greek force defeated a Persian landing at Marathon during Darius I’s campaign.",
+    "cost": "Greek and Persian dead are reported in ancient figures that historians treat cautiously. The battle became a founding story for Athens.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": -499,
+        "id": "ionian-revolt",
+        "note": "The Ionian Revolt had drawn Persian attention to the Aegean."
+      }
+    ],
+    "foreshadows": [
+      {
+        "year": -480,
+        "id": "xerxes-greece",
+        "note": "Later outcome: Xerxes launched a larger invasion ten years later."
+      }
+    ],
+    "sources": [
+      "Herodotus, Histories"
+    ]
+  },
+  {
+    "id": "ionian-revolt",
+    "title": "Ionian Revolt",
+    "start": -499,
+    "end": -493,
+    "kind": "uprising",
+    "region": "Middle East",
+    "place": "Ionia, western Anatolia",
+    "lat": 38.4,
+    "lon": 27.1,
+    "summary": "Greek cities of Ionia rebelled against Persian rule, with limited help from Athens and Eretria. Persia crushed the revolt.",
+    "cost": "Miletus was sacked. The revolt widened into the Persian Wars.",
+    "noteworthy": true,
+    "causes": [],
+    "foreshadows": [
+      {
+        "year": -490,
+        "id": "marathon",
+        "note": "Later outcome: Darius sent a punitive expedition that ended at Marathon."
+      }
+    ],
+    "sources": [
+      "Herodotus, Histories"
+    ]
+  },
+  {
+    "id": "xerxes-greece",
+    "title": "Xerxes’ invasion of Greece",
+    "start": -480,
+    "end": -479,
+    "kind": "campaign",
+    "region": "Europe",
+    "place": "Thermopylae, Salamis, Plataea",
+    "lat": 38.0,
+    "lon": 23.7,
+    "summary": "Xerxes invaded Greece. Persian forces won at Thermopylae, lost the sea fight at Salamis, and were defeated on land at Plataea in 479 BCE.",
+    "cost": "Cities were burned, including Athens. Fleet and army losses were heavy on both sides.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": -490,
+        "id": "marathon",
+        "note": "The earlier Persian defeat at Marathon did not end Persian aims in Greece."
+      }
+    ],
+    "foreshadows": [
+      {
+        "year": -431,
+        "id": "peloponnesian-war",
+        "note": "Later outcome: Athens’ wartime leadership of the Delian League fed rivalry with Sparta and the Peloponnesian War."
+      }
+    ],
+    "sources": [
+      "Herodotus; Aeschylus, Persians; Thucydides on the later alliance system"
+    ]
+  },
+  {
+    "id": "peloponnesian-war",
+    "title": "Peloponnesian War",
+    "start": -431,
+    "end": -404,
+    "kind": "war",
+    "region": "Europe",
+    "place": "Greek world",
+    "lat": 37.98,
+    "lon": 23.73,
+    "summary": "Athens and Sparta, with their allies, fought a long war across Greece, the Aegean, and Sicily. Thucydides wrote a contemporary history of its first years and treated fear, honor, and interest as causes.",
+    "cost": "Plague in Athens, the Sicilian disaster, and reprisals against cities such as Melos and Mytilene show the civilian cost. Sparta won, but the Greek city-states were exhausted.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": -480,
+        "id": "xerxes-greece",
+        "note": "The Persian Wars left Athens leading a naval alliance that Sparta came to fear."
+      }
+    ],
+    "foreshadows": [
+      {
+        "year": -338,
+        "id": "chaeronea",
+        "note": "Later outcome: Macedon under Philip II later defeated the exhausted southern Greek states at Chaeronea."
+      }
+    ],
+    "sources": [
+      "Thucydides; Xenophon, Hellenica"
+    ]
+  },
+  {
+    "id": "chaeronea",
+    "title": "Battle of Chaeronea",
+    "start": -338,
+    "end": -338,
+    "kind": "battle",
+    "region": "Europe",
+    "place": "Chaeronea, Greece",
+    "lat": 38.5,
+    "lon": 22.85,
+    "summary": "Philip II of Macedon defeated Athens and Thebes. Macedon became the leading power in Greece.",
+    "cost": "The Sacred Band of Thebes was destroyed. Greek independence of action narrowed sharply.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": -431,
+        "id": "peloponnesian-war",
+        "note": "Decades of Greek interstate war left the city-states unable to stop Macedon."
+      }
+    ],
+    "foreshadows": [
+      {
+        "year": -334,
+        "id": "alexander-campaigns",
+        "note": "Later outcome: Philip’s son Alexander launched the invasion of the Persian Empire."
+      }
+    ],
+    "sources": [
+      "Diodorus; Plutarch; later summaries of Philip’s reign"
+    ]
+  },
+  {
+    "id": "alexander-campaigns",
+    "title": "Campaigns of Alexander the Great",
+    "start": -334,
+    "end": -323,
+    "kind": "campaign",
+    "region": "Middle East",
+    "place": "From Greece to the Indus",
+    "lat": 32.0,
+    "lon": 44.0,
+    "summary": "Alexander of Macedon conquered the Persian Empire, Egypt, and lands into Central Asia and northwest India. After his death the empire split among generals.",
+    "cost": "Cities such as Tyre and Persepolis suffered sack or fire. Campaigns, sieges, and reprisals killed soldiers and civilians across three continents.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": -338,
+        "id": "chaeronea",
+        "note": "Macedon’s victory in Greece made the eastern campaign possible."
+      }
+    ],
+    "foreshadows": [
+      {
+        "year": -301,
+        "id": "hellenistic-wars",
+        "note": "Later outcome: successor wars divided Alexander’s conquests into Hellenistic kingdoms."
+      }
+    ],
+    "sources": [
+      "Arrian; Plutarch; Diodorus"
+    ]
+  },
+  {
+    "id": "hellenistic-wars",
+    "title": "Wars of Alexander’s successors",
+    "start": -323,
+    "end": -281,
+    "kind": "war",
+    "region": "Middle East",
+    "place": "Eastern Mediterranean and western Asia",
+    "lat": 36.0,
+    "lon": 36.0,
+    "summary": "The Diadochi fought for Alexander’s empire. Kingdoms of the Ptolemies, Seleucids, and Antigonids emerged.",
+    "cost": "Repeated wars taxed cities and countryside from Greece to Iran.",
+    "noteworthy": false,
+    "causes": [
+      {
+        "year": -334,
+        "id": "alexander-campaigns",
+        "note": "Alexander left no settled succession."
+      }
+    ],
+    "foreshadows": [],
+    "sources": [
+      "Diodorus; Plutarch"
+    ]
+  },
+  {
+    "id": "warring-states",
+    "title": "Warring States period in China",
+    "start": -475,
+    "end": -221,
+    "kind": "war",
+    "region": "East Asia",
+    "place": "Chinese states",
+    "lat": 34.5,
+    "lon": 110.0,
+    "summary": "Qin, Chu, Qi, Yan, Han, Zhao, and Wei fought with mass infantry, cavalry, and crossbows. States built walls, registered households, and reformed armies. Military texts, including the Sunzi tradition, belong to this long age of war.",
+    "cost": "Battles such as Changping were remembered for mass killings of surrendered soldiers. Ordinary people supplied grain, labor, and conscripts.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": -1046,
+        "id": "zhou-shang",
+        "note": "The Zhou order had broken into competing states."
+      }
+    ],
+    "foreshadows": [
+      {
+        "year": -221,
+        "id": "qin-unification",
+        "note": "Later outcome: Qin conquered the other states and created a unified empire."
+      }
+    ],
+    "sources": [
+      "Shiji; Zhan Guo Ce; excavated military texts"
+    ]
+  },
+  {
+    "id": "qin-unification",
+    "title": "Qin unification of China",
+    "start": -221,
+    "end": -221,
+    "kind": "empire",
+    "region": "East Asia",
+    "place": "China",
+    "lat": 34.3,
+    "lon": 108.9,
+    "summary": "Qin Shi Huang completed the conquest of the other Warring States. The new empire standardized script, weights, and administration, and used forced labor on walls, roads, and the imperial tomb.",
+    "cost": "Unification ended interstate war for a time, but Qin rule was harsh. Rebellions followed the First Emperor’s death.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": -475,
+        "id": "warring-states",
+        "note": "Qin’s military and administrative reforms were forged in the Warring States."
+      }
+    ],
+    "foreshadows": [
+      {
+        "year": -202,
+        "id": "han-founded",
+        "note": "Later outcome: after Qin’s collapse, the Han dynasty was founded."
+      }
+    ],
+    "sources": [
+      "Shiji"
+    ]
+  },
+  {
+    "id": "punic-wars",
+    "title": "Punic Wars",
+    "start": -264,
+    "end": -146,
+    "kind": "war",
+    "region": "Europe",
+    "place": "Western and central Mediterranean",
+    "lat": 36.8,
+    "lon": 10.2,
+    "summary": "Rome and Carthage fought three wars for Sicily, Spain, Italy, and North Africa. Hannibal’s invasion of Italy in the Second Punic War nearly broke Rome. Rome destroyed Carthage in 146 BCE.",
+    "cost": "Italy was ravaged in the Second War. Ancient figures for Cannae and other battles are large. Carthage’s destruction killed or enslaved a city population.",
+    "noteworthy": true,
+    "causes": [],
+    "foreshadows": [
+      {
+        "year": -146,
+        "id": "carthage-destroyed",
+        "note": "Later outcome: the Third Punic War ended with the destruction of Carthage."
+      }
+    ],
+    "sources": [
+      "Polybius; Livy"
+    ]
+  },
+  {
+    "id": "carthage-destroyed",
+    "title": "Destruction of Carthage",
+    "start": -146,
+    "end": -146,
+    "kind": "empire",
+    "region": "Africa",
+    "place": "Carthage",
+    "lat": 36.85,
+    "lon": 10.32,
+    "summary": "Rome ended the Third Punic War by taking and destroying Carthage. Roman power in the western Mediterranean was unmatched.",
+    "cost": "Survivors were killed or enslaved. The city’s end became a later byword for total defeat.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": -264,
+        "id": "punic-wars",
+        "note": "A century of Roman-Carthaginian war ended here."
+      }
+    ],
+    "foreshadows": [],
+    "sources": [
+      "Polybius; Appian"
+    ]
+  },
+  {
+    "id": "han-founded",
+    "title": "Han dynasty founded",
+    "start": -202,
+    "end": -202,
+    "kind": "empire",
+    "region": "East Asia",
+    "place": "China",
+    "lat": 34.3,
+    "lon": 108.9,
+    "summary": "Liu Bang defeated Xiang Yu and founded the Han. The new dynasty kept much of Qin’s centralized machinery while easing some of its harshest laws.",
+    "cost": "The Chu-Han war left widespread devastation after Qin’s fall.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": -221,
+        "id": "qin-unification",
+        "note": "Qin’s collapse opened a civil war."
+      }
+    ],
+    "foreshadows": [
+      {
+        "year": -119,
+        "id": "han-xiongnu",
+        "note": "Later outcome: Han emperors later fought long wars with the Xiongnu on the northern frontier."
+      }
+    ],
+    "sources": [
+      "Shiji; Hanshu"
+    ]
+  },
+  {
+    "id": "kalinga",
+    "title": "Ashoka’s Kalinga war",
+    "start": -261,
+    "end": -261,
+    "kind": "war",
+    "region": "South Asia",
+    "place": "Kalinga, eastern India",
+    "lat": 20.3,
+    "lon": 85.8,
+    "summary": "Ashoka of the Mauryan Empire conquered Kalinga. His later edicts describe remorse at the killing and deportation, and announce a turn toward dhamma. The edicts are a rare royal admission of war’s cost.",
+    "cost": "Ashoka’s own inscription claims 100,000 killed and 150,000 deported. Those figures are the king’s, not a modern count.",
+    "noteworthy": true,
+    "causes": [],
+    "foreshadows": [],
+    "sources": [
+      "Ashoka’s Major Rock Edict 13"
+    ]
+  },
+  {
+    "id": "han-xiongnu",
+    "title": "Han–Xiongnu wars",
+    "start": -133,
+    "end": -89,
+    "kind": "war",
+    "region": "East Asia",
+    "place": "Northern China and the steppe",
+    "lat": 41.0,
+    "lon": 110.0,
+    "summary": "Emperor Wu of Han launched long campaigns against the Xiongnu, seeking horses, security, and control of western routes. The wars opened paths later called the Silk Roads and exhausted Han finances.",
+    "cost": "Frontier populations suffered raids and conscription. Xiongnu and Han dead are poorly counted.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": -202,
+        "id": "han-founded",
+        "note": "The Han inherited a northern frontier problem from Qin."
+      }
+    ],
+    "foreshadows": [],
+    "sources": [
+      "Shiji; Hanshu"
+    ]
+  },
+  {
+    "id": "carrhae",
+    "title": "Battle of Carrhae",
+    "start": -53,
+    "end": -53,
+    "kind": "battle",
+    "region": "Middle East",
+    "place": "Carrhae (Harran)",
+    "lat": 36.86,
+    "lon": 39.03,
+    "summary": "Parthian horse archers and cataphracts destroyed a Roman army under Crassus. The defeat fixed a long Roman-Parthian frontier.",
+    "cost": "Most of Crassus’ army was killed or captured.",
+    "noteworthy": true,
+    "causes": [],
+    "foreshadows": [],
+    "sources": [
+      "Plutarch, Crassus; Cassius Dio"
+    ]
+  },
+  {
+    "id": "teutoburg",
+    "title": "Battle of the Teutoburg Forest",
+    "start": 9,
+    "end": 9,
+    "kind": "battle",
+    "region": "Europe",
+    "place": "Germania",
+    "lat": 52.4,
+    "lon": 8.1,
+    "summary": "An alliance of Germanic groups under Arminius destroyed three Roman legions under Varus. Rome stopped trying to annex Germania east of the Rhine.",
+    "cost": "The legions were wiped out. The Rhine became a lasting frontier.",
+    "noteworthy": true,
+    "causes": [],
+    "foreshadows": [],
+    "sources": [
+      "Tacitus; Cassius Dio; Velleius Paterculus"
+    ]
+  },
+  {
+    "id": "red-eyebrows",
+    "title": "Xin collapse and Han restoration",
+    "start": 9,
+    "end": 23,
+    "kind": "uprising",
+    "region": "East Asia",
+    "place": "China",
+    "lat": 34.5,
+    "lon": 112.0,
+    "summary": "Wang Mang’s Xin dynasty fell amid famine and rebellion, including the Red Eyebrows. The Eastern Han was restored.",
+    "cost": "Civil war and famine killed large numbers; exact totals are unknown.",
+    "noteworthy": false,
+    "causes": [],
+    "foreshadows": [],
+    "sources": [
+      "Hanshu; Hou Hanshu"
+    ]
+  },
+  {
+    "id": "three-kingdoms",
+    "title": "End of Han and the Three Kingdoms",
+    "start": 184,
+    "end": 280,
+    "kind": "war",
+    "region": "East Asia",
+    "place": "China",
+    "lat": 34.0,
+    "lon": 112.0,
+    "summary": "The Yellow Turban rebellion shook the Eastern Han. Warlords divided China into Wei, Shu, and Wu. The period later became a store of strategic stories, not all of them historical.",
+    "cost": "Population fell sharply. War, plague, and displacement marked the third century.",
+    "noteworthy": true,
+    "causes": [],
+    "foreshadows": [],
+    "sources": [
+      "Sanguozhi; Hou Hanshu"
+    ]
+  },
+  {
+    "id": "adrianople",
+    "title": "Battle of Adrianople",
+    "start": 378,
+    "end": 378,
+    "kind": "battle",
+    "region": "Europe",
+    "place": "Adrianople (Edirne)",
+    "lat": 41.68,
+    "lon": 26.56,
+    "summary": "Gothic forces defeated and killed the eastern emperor Valens. The battle exposed the limits of Roman field armies against settled and migrating armed groups inside the empire.",
+    "cost": "A large part of the eastern field army was destroyed.",
+    "noteworthy": true,
+    "causes": [],
+    "foreshadows": [
+      {
+        "year": 410,
+        "id": "sack-rome-410",
+        "note": "Later outcome: Gothic forces later entered Italy and sacked Rome in 410."
+      }
+    ],
+    "sources": [
+      "Ammianus Marcellinus"
+    ]
+  },
+  {
+    "id": "sack-rome-410",
+    "title": "Sack of Rome by Alaric",
+    "start": 410,
+    "end": 410,
+    "kind": "battle",
+    "region": "Europe",
+    "place": "Rome",
+    "lat": 41.9,
+    "lon": 12.5,
+    "summary": "Visigoths under Alaric sacked Rome. The political shock was greater than the physical ruin. The western empire continued, but its Italian core was no longer secure.",
+    "cost": "The sack lasted days. Later Christian writers treated it as a moral turning point.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 378,
+        "id": "adrianople",
+        "note": "Adrianople had shown that Gothic armies could defeat imperial forces."
+      }
+    ],
+    "foreshadows": [
+      {
+        "year": 476,
+        "id": "western-rome-end",
+        "note": "Later outcome: the western imperial court in Italy ended in 476."
+      }
+    ],
+    "sources": [
+      "Zosimus; Augustine’s later reflections; contemporary chronicles"
+    ]
+  },
+  {
+    "id": "chalons",
+    "title": "Battle of the Catalaunian Plains",
+    "start": 451,
+    "end": 451,
+    "kind": "battle",
+    "region": "Europe",
+    "place": "Near Châlons, Gaul",
+    "lat": 48.96,
+    "lon": 4.36,
+    "summary": "A Roman-led coalition including Visigoths checked Attila’s Hunnic army in Gaul. The Huns withdrew, then invaded Italy the next year.",
+    "cost": "Losses were heavy; the battle did not destroy Hunnic power at once.",
+    "noteworthy": false,
+    "causes": [],
+    "foreshadows": [],
+    "sources": [
+      "Jordanes; later chronicles"
+    ]
+  },
+  {
+    "id": "western-rome-end",
+    "title": "End of the western Roman imperial court",
+    "start": 476,
+    "end": 476,
+    "kind": "empire",
+    "region": "Europe",
+    "place": "Italy",
+    "lat": 44.4,
+    "lon": 12.2,
+    "summary": "Odoacer deposed the boy emperor Romulus Augustulus. Roman institutions continued in the east at Constantinople. In the west, successor kingdoms ruled Italy, Gaul, Spain, and Africa.",
+    "cost": "The change was a political end more than a single battle. Italian civilians had already lived through decades of invasion and civil war.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 410,
+        "id": "sack-rome-410",
+        "note": "The sack of Rome was one sign of western imperial weakness."
+      }
+    ],
+    "foreshadows": [],
+    "sources": [
+      "Jordanes; Marcellinus Comes; later Byzantine chronicles"
+    ]
+  },
+  {
+    "id": "justinian-wars",
+    "title": "Justinian’s reconquests",
+    "start": 533,
+    "end": 554,
+    "kind": "campaign",
+    "region": "Europe",
+    "place": "North Africa, Italy, southern Spain",
+    "lat": 41.9,
+    "lon": 12.5,
+    "summary": "The eastern Roman Empire under Justinian retook Vandal Africa and Ostrogothic Italy, at great cost. Plague from 541 onward compounded the wars.",
+    "cost": "Italy was devastated by the Gothic War. Plague killed widely around the Mediterranean.",
+    "noteworthy": true,
+    "causes": [],
+    "foreshadows": [],
+    "sources": [
+      "Procopius"
+    ]
+  },
+  {
+    "id": "sui-tang",
+    "title": "Sui unification and Tang founding",
+    "start": 581,
+    "end": 618,
+    "kind": "empire",
+    "region": "East Asia",
+    "place": "China",
+    "lat": 34.3,
+    "lon": 108.9,
+    "summary": "The Sui reunified China after centuries of division, then fell after costly wars against Goguryeo and internal revolt. The Tang took power in 618.",
+    "cost": "Sui campaigns and canal labor imposed heavy burdens. Rebellion followed military failure.",
+    "noteworthy": true,
+    "causes": [],
+    "foreshadows": [
+      {
+        "year": 751,
+        "id": "talas",
+        "note": "Later outcome: Tang power in Central Asia later met Abbasid forces at Talas."
+      }
+    ],
+    "sources": [
+      "Suishu; Jiu Tangshu"
+    ]
+  },
+  {
+    "id": "islamic-conquests",
+    "title": "Early Islamic conquests",
+    "start": 632,
+    "end": 750,
+    "kind": "campaign",
+    "region": "Middle East",
+    "place": "Arabia, Levant, Iran, Egypt, North Africa, Iberia",
+    "lat": 33.3,
+    "lon": 44.4,
+    "summary": "After Muhammad’s death, Arab-led armies took Byzantine Syria and Egypt and overthrew the Sasanian Empire, then pushed into North Africa, Iberia, and Central Asia. Local populations, taxes, and religious change followed conquest at different speeds.",
+    "cost": "Battles such as Yarmouk and al-Qadisiyyah broke imperial armies. Sieges and later civil wars added to the toll.",
+    "noteworthy": true,
+    "causes": [],
+    "foreshadows": [
+      {
+        "year": 732,
+        "id": "tours",
+        "note": "Later outcome: Umayyad expansion into Gaul was checked near Tours in 732."
+      },
+      {
+        "year": 751,
+        "id": "talas",
+        "note": "Later outcome: Abbasid and Tang forces met at Talas in 751."
+      }
+    ],
+    "sources": [
+      "Al-Tabari; Byzantine and Armenian chronicles; later Islamic histories"
+    ]
+  },
+  {
+    "id": "yarmouk",
+    "title": "Battle of the Yarmuk",
+    "start": 636,
+    "end": 636,
+    "kind": "battle",
+    "region": "Middle East",
+    "place": "Yarmuk River",
+    "lat": 32.75,
+    "lon": 35.95,
+    "summary": "A Muslim Arab army defeated a larger Byzantine force. Byzantine Syria was lost.",
+    "cost": "The defeat ended Byzantine field power in the Levant for centuries.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 632,
+        "id": "islamic-conquests",
+        "note": "The battle was part of the early conquests after the Ridda wars."
+      }
+    ],
+    "foreshadows": [],
+    "sources": [
+      "Al-Tabari; Byzantine chronicles"
+    ]
+  },
+  {
+    "id": "tours",
+    "title": "Battle of Tours / Poitiers",
+    "start": 732,
+    "end": 732,
+    "kind": "battle",
+    "region": "Europe",
+    "place": "Near Tours, Francia",
+    "lat": 47.39,
+    "lon": 0.69,
+    "summary": "Frankish forces under Charles Martel defeated an Umayyad army. Muslim rule remained in Iberia. Later European memory inflated the battle into a civilizational turning point; historians treat it as an important check, not the sole reason Islamic rule did not cross the Pyrenees for good.",
+    "cost": "The campaign was one raid and battle among many along a moving frontier.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 711,
+        "id": "iberia-711",
+        "note": "Umayyad forces had entered Iberia in 711."
+      }
+    ],
+    "foreshadows": [],
+    "sources": [
+      "Chronicle of 754; later Frankish annals"
+    ]
+  },
+  {
+    "id": "iberia-711",
+    "title": "Umayyad conquest of Iberia begins",
+    "start": 711,
+    "end": 718,
+    "kind": "campaign",
+    "region": "Europe",
+    "place": "Iberian Peninsula",
+    "lat": 36.1,
+    "lon": -5.3,
+    "summary": "An army under Tariq ibn Ziyad crossed into Iberia. The Visigothic kingdom collapsed. Al-Andalus became a lasting Islamic polity.",
+    "cost": "The conquest was rapid. Later centuries of frontier war followed.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 632,
+        "id": "islamic-conquests",
+        "note": "The Iberian campaign continued the western expansion from North Africa."
+      }
+    ],
+    "foreshadows": [
+      {
+        "year": 732,
+        "id": "tours",
+        "note": "Later outcome: a later raid into Francia was checked near Tours."
+      }
+    ],
+    "sources": [
+      "Chronicle of 754; later Arabic histories"
+    ]
+  },
+  {
+    "id": "an-lushan",
+    "title": "An Lushan Rebellion",
+    "start": 755,
+    "end": 763,
+    "kind": "uprising",
+    "region": "East Asia",
+    "place": "Tang China",
+    "lat": 34.3,
+    "lon": 108.9,
+    "summary": "A frontier general rebelled against the Tang. The dynasty survived with foreign help, but lost much of its Central Asian reach. Census figures suggest a huge drop in registered population, from death and from people leaving the tax rolls.",
+    "cost": "The rebellion is among the deadliest civil wars in premodern history. Counts are uncertain and very large.",
+    "noteworthy": true,
+    "causes": [],
+    "foreshadows": [],
+    "sources": [
+      "Jiu Tangshu; Xin Tangshu"
+    ]
+  },
+  {
+    "id": "talas",
+    "title": "Battle of Talas",
+    "start": 751,
+    "end": 751,
+    "kind": "battle",
+    "region": "Central Asia",
+    "place": "Talas River",
+    "lat": 42.9,
+    "lon": 71.4,
+    "summary": "Abbasid and Tang armies fought near Talas. Tang forces withdrew. The battle is often linked, perhaps too neatly, to the later spread of papermaking westward.",
+    "cost": "The strategic result was Tang retreat from the western Tarim approaches, not a remaking of China itself.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 581,
+        "id": "sui-tang",
+        "note": "Tang expansion had reached deep into Central Asia."
+      }
+    ],
+    "foreshadows": [],
+    "sources": [
+      "Tang histories; Arabic histories"
+    ]
+  },
+  {
+    "id": "lindisfarne",
+    "title": "Viking raid on Lindisfarne",
+    "start": 793,
+    "end": 793,
+    "kind": "campaign",
+    "region": "Europe",
+    "place": "Lindisfarne, Northumbria",
+    "lat": 55.67,
+    "lon": -1.8,
+    "summary": "A Viking raid on the monastery at Lindisfarne became a famous early marker of Scandinavian overseas attacks. Raids, trade, and later settlement followed across the British Isles, Francia, and beyond.",
+    "cost": "Monasteries and coastal towns were looted. Captives were enslaved.",
+    "noteworthy": true,
+    "causes": [],
+    "foreshadows": [
+      {
+        "year": 1066,
+        "id": "hastings",
+        "note": "Later outcome: Scandinavian and Norman power later shaped England, culminating in 1066."
+      }
+    ],
+    "sources": [
+      "Anglo-Saxon Chronicle"
+    ]
+  },
+  {
+    "id": "charlemagne-saxons",
+    "title": "Charlemagne’s Saxon wars",
+    "start": 772,
+    "end": 804,
+    "kind": "war",
+    "region": "Europe",
+    "place": "Saxony",
+    "lat": 52.0,
+    "lon": 9.0,
+    "summary": "Charlemagne fought repeated campaigns to conquer and Christianize the Saxons. Forced conversion, deportation, and harsh capitularies accompanied the wars. In 800 he was crowned emperor in Rome.",
+    "cost": "The Saxon wars lasted a generation. Reprisals included mass killings recorded in Frankish sources.",
+    "noteworthy": true,
+    "causes": [],
+    "foreshadows": [],
+    "sources": [
+      "Royal Frankish Annals; Einhard"
+    ]
+  },
+  {
+    "id": "baghdad-founding",
+    "title": "Founding of Baghdad",
+    "start": 762,
+    "end": 762,
+    "kind": "other",
+    "region": "Middle East",
+    "place": "Baghdad",
+    "lat": 33.3,
+    "lon": 44.4,
+    "summary": "The Abbasid caliph al-Mansur founded Baghdad as a new capital. The city became a political and intellectual center. Its later sieges would mark turning points in Islamic and Mongol history.",
+    "cost": "The founding itself was a political act. Later wars around the city killed many.",
+    "noteworthy": false,
+    "causes": [],
+    "foreshadows": [
+      {
+        "year": 1258,
+        "id": "baghdad-1258",
+        "note": "Later outcome: Mongol forces sacked Baghdad in 1258."
+      }
+    ],
+    "sources": [
+      "Al-Tabari; later Abbasid histories"
+    ]
+  },
+  {
+    "id": "huang-chao",
+    "title": "Huang Chao rebellion and Tang collapse",
+    "start": 874,
+    "end": 884,
+    "kind": "uprising",
+    "region": "East Asia",
+    "place": "Tang China",
+    "lat": 34.3,
+    "lon": 108.9,
+    "summary": "Huang Chao’s rebellion sacked Chang’an and fatally weakened the Tang. The dynasty formally ended in 907.",
+    "cost": "The late Tang wars killed widely and broke central control.",
+    "noteworthy": false,
+    "causes": [
+      {
+        "year": 755,
+        "id": "an-lushan",
+        "note": "The An Lushan rebellion had already weakened Tang central power."
+      }
+    ],
+    "foreshadows": [],
+    "sources": [
+      "Xin Tangshu"
+    ]
+  },
+  {
+    "id": "hastings",
+    "title": "Norman conquest of England",
+    "start": 1066,
+    "end": 1071,
+    "kind": "campaign",
+    "region": "Europe",
+    "place": "Hastings and England",
+    "lat": 50.91,
+    "lon": 0.49,
+    "summary": "William of Normandy defeated Harold Godwinson at Hastings. Norman rule remade English landholding, language, and military obligation.",
+    "cost": "The Harrying of the North later killed and displaced many people. Conquest was not finished at Hastings.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 793,
+        "id": "lindisfarne",
+        "note": "England had already been reshaped by earlier Scandinavian invasions and settlement."
+      }
+    ],
+    "foreshadows": [],
+    "sources": [
+      "Bayeux Tapestry; Anglo-Saxon Chronicle; William of Poitiers"
+    ]
+  },
+  {
+    "id": "manzikert",
+    "title": "Battle of Manzikert",
+    "start": 1071,
+    "end": 1071,
+    "kind": "battle",
+    "region": "Middle East",
+    "place": "Manzikert (Malazgirt)",
+    "lat": 39.14,
+    "lon": 42.54,
+    "summary": "Seljuk Turks under Alp Arslan defeated the Byzantine emperor Romanos IV. Anatolia opened to Turkic settlement and later Muslim polities.",
+    "cost": "The military defeat was followed by Byzantine civil war. Anatolian towns changed hands over the following decades.",
+    "noteworthy": true,
+    "causes": [],
+    "foreshadows": [
+      {
+        "year": 1096,
+        "id": "first-crusade",
+        "note": "Later outcome: Byzantine appeals for help formed part of the background to the First Crusade."
+      },
+      {
+        "year": 1453,
+        "id": "constantinople-1453",
+        "note": "Later outcome: Ottoman heirs of the Anatolian Turkish polities later took Constantinople."
+      }
+    ],
+    "sources": [
+      "Michael Attaleiates; later Byzantine and Islamic histories"
+    ]
+  },
+  {
+    "id": "first-crusade",
+    "title": "First Crusade",
+    "start": 1096,
+    "end": 1099,
+    "kind": "campaign",
+    "region": "Middle East",
+    "place": "From Europe to Jerusalem",
+    "lat": 31.78,
+    "lon": 35.23,
+    "summary": "Western European armies marched to the Levant and took Jerusalem in 1099. Crusader states were founded. Jewish communities in the Rhineland were massacred by some crusading bands on the way.",
+    "cost": "The sack of Jerusalem killed many Muslim and Jewish inhabitants. The crusades began two centuries of intermittent holy war.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1071,
+        "id": "manzikert",
+        "note": "Byzantine losses in Anatolia formed part of the appeal for western help."
+      }
+    ],
+    "foreshadows": [
+      {
+        "year": 1187,
+        "id": "hattin",
+        "note": "Later outcome: Saladin’s victory at Hattin in 1187 led to the loss of Jerusalem."
+      }
+    ],
+    "sources": [
+      "Gesta Francorum; Fulcher of Chartres; Ibn al-Athir; Hebrew chronicles of the Rhineland massacres"
+    ]
+  },
+  {
+    "id": "hattin",
+    "title": "Battle of Hattin and loss of Jerusalem",
+    "start": 1187,
+    "end": 1187,
+    "kind": "battle",
+    "region": "Middle East",
+    "place": "Hattin, near Tiberias",
+    "lat": 32.8,
+    "lon": 35.45,
+    "summary": "Saladin defeated the army of the Kingdom of Jerusalem. Jerusalem surrendered later that year. The Third Crusade followed and failed to retake the city.",
+    "cost": "The field army of the kingdom was destroyed. Captives were killed or ransomed.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1096,
+        "id": "first-crusade",
+        "note": "The crusader kingdom founded after 1099 was broken at Hattin."
+      }
+    ],
+    "foreshadows": [],
+    "sources": [
+      "Imad al-Din; Ibn al-Athir; Latin crusade chronicles"
+    ]
+  },
+  {
+    "id": "genghis-rise",
+    "title": "Rise of the Mongol Empire",
+    "start": 1206,
+    "end": 1227,
+    "kind": "empire",
+    "region": "Central Asia",
+    "place": "Mongolian steppe and beyond",
+    "lat": 47.9,
+    "lon": 106.9,
+    "summary": "Temüjin was proclaimed Genghis Khan in 1206. Mongol armies conquered the Western Xia, parts of Jin China, Khwarezm, and lands toward the Caucasus. Organization, mobility, and terror against resisting cities marked the campaigns.",
+    "cost": "Cities that resisted, including in Khwarezm, were massacred. The human cost across Asia was enormous.",
+    "noteworthy": true,
+    "causes": [],
+    "foreshadows": [
+      {
+        "year": 1241,
+        "id": "mohi",
+        "note": "Later outcome: Mongol armies later reached Poland and Hungary in 1241."
+      },
+      {
+        "year": 1258,
+        "id": "baghdad-1258",
+        "note": "Later outcome: a later Mongol army sacked Baghdad in 1258."
+      },
+      {
+        "year": 1279,
+        "id": "song-falls",
+        "note": "Later outcome: Kublai Khan completed the conquest of Song China in 1279."
+      }
+    ],
+    "sources": [
+      "Secret History of the Mongols; Persian and Chinese histories"
+    ]
+  },
+  {
+    "id": "mohi",
+    "title": "Mongol invasion of Hungary and Poland",
+    "start": 1241,
+    "end": 1242,
+    "kind": "campaign",
+    "region": "Europe",
+    "place": "Mohi, Hungary, and Legnica",
+    "lat": 47.98,
+    "lon": 20.9,
+    "summary": "Mongol armies defeated Hungarian forces at Mohi and a Polish-led force at Legnica, then withdrew in 1242 after Ögedei Khan’s death.",
+    "cost": "Hungary was devastated. The withdrawal was sudden; the destruction was not.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1206,
+        "id": "genghis-rise",
+        "note": "The European campaign continued the Mongol expansion begun under Genghis Khan."
+      }
+    ],
+    "foreshadows": [],
+    "sources": [
+      "Thomas of Split; Rogerius; Persian histories"
+    ]
+  },
+  {
+    "id": "baghdad-1258",
+    "title": "Mongol sack of Baghdad",
+    "start": 1258,
+    "end": 1258,
+    "kind": "battle",
+    "region": "Middle East",
+    "place": "Baghdad",
+    "lat": 33.3,
+    "lon": 44.4,
+    "summary": "Hülegü’s army took Baghdad and killed the Abbasid caliph. The sack ended Baghdad’s role as Abbasid capital. Mamluk forces later stopped a Mongol advance at Ain Jalut in 1260.",
+    "cost": "Contemporary and later accounts describe very large death tolls. The city’s libraries and population suffered catastrophic loss.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1206,
+        "id": "genghis-rise",
+        "note": "The Ilkhanid campaign continued Mongol expansion."
+      },
+      {
+        "year": 762,
+        "id": "baghdad-founding",
+        "note": "Baghdad had been the Abbasid capital since 762."
+      }
+    ],
+    "foreshadows": [
+      {
+        "year": 1260,
+        "id": "ain-jalut",
+        "note": "Later outcome: Mamluk victory at Ain Jalut checked further Mongol advance into Syria and Egypt."
+      }
+    ],
+    "sources": [
+      "Rashid al-Din; Ibn Kathir; Hülegü’s letters"
+    ]
+  },
+  {
+    "id": "ain-jalut",
+    "title": "Battle of Ain Jalut",
+    "start": 1260,
+    "end": 1260,
+    "kind": "battle",
+    "region": "Middle East",
+    "place": "Ain Jalut, Galilee",
+    "lat": 32.55,
+    "lon": 35.36,
+    "summary": "The Mamluk sultanate of Egypt defeated a Mongol force. The battle helped set a limit to Mongol expansion in the Levant.",
+    "cost": "The fight was small compared with earlier Mongol campaigns, but its political result was large.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1258,
+        "id": "baghdad-1258",
+        "note": "The Mamluks faced the Mongols after Baghdad’s fall."
+      }
+    ],
+    "foreshadows": [],
+    "sources": [
+      "Mamluk chronicles; Persian histories"
+    ]
+  },
+  {
+    "id": "song-falls",
+    "title": "Yuan conquest of Song China",
+    "start": 1276,
+    "end": 1279,
+    "kind": "empire",
+    "region": "East Asia",
+    "place": "Southern China",
+    "lat": 30.25,
+    "lon": 120.17,
+    "summary": "Kublai Khan’s Yuan forces took the Southern Song. The last Song court was destroyed at Yamen in 1279. China was reunified under Mongol rule.",
+    "cost": "Sieges, including Xiangyang, and the final naval defeat killed many. Song loyalists remembered the fall as a catastrophe.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1206,
+        "id": "genghis-rise",
+        "note": "The conquest of Song completed a process begun under earlier Mongol rulers."
+      }
+    ],
+    "foreshadows": [
+      {
+        "year": 1368,
+        "id": "ming-founded",
+        "note": "Later outcome: the Ming drove the Yuan from China in 1368."
+      }
+    ],
+    "sources": [
+      "Songshi; Yuanshi"
+    ]
+  },
+  {
+    "id": "kamikaze",
+    "title": "Mongol invasions of Japan",
+    "start": 1274,
+    "end": 1281,
+    "kind": "campaign",
+    "region": "East Asia",
+    "place": "Hakata Bay, Japan",
+    "lat": 33.6,
+    "lon": 130.4,
+    "summary": "Yuan fleets invaded Japan in 1274 and 1281. Japanese resistance and storms wrecked the invasions. Later Japanese memory called the storms kamikaze, divine winds.",
+    "cost": "Coastal fighting and shipwrecks killed invaders and defenders. Japan remained unconquered.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1276,
+        "id": "song-falls",
+        "note": "Kublai’s court sought to extend Yuan power after, and during, the Song conquest."
+      }
+    ],
+    "foreshadows": [],
+    "sources": [
+      "Yuan histories; Japanese scrolls and chronicles"
+    ]
+  },
+  {
+    "id": "mamluk-delhi",
+    "title": "Delhi Sultanate and Mongol pressure",
+    "start": 1206,
+    "end": 1290,
+    "kind": "empire",
+    "region": "South Asia",
+    "place": "Delhi and northern India",
+    "lat": 28.61,
+    "lon": 77.21,
+    "summary": "The Delhi Sultanate, founded after Ghurid conquests, held northern India and repeatedly faced Mongol raids. Sultanate armies, slave soldiers, and fortresses shaped the period.",
+    "cost": "Conquest and raids hit cities and countryside. Temple destruction and enslavement appear in contemporary accounts.",
+    "noteworthy": false,
+    "causes": [],
+    "foreshadows": [],
+    "sources": [
+      "Minhaj-i-Siraj; later sultanate chronicles"
+    ]
+  },
+  {
+    "id": "mansa-musa",
+    "title": "Mali at its height",
+    "start": 1312,
+    "end": 1337,
+    "kind": "empire",
+    "region": "Africa",
+    "place": "Mali, West Africa",
+    "lat": 12.65,
+    "lon": -8.0,
+    "summary": "Under Mansa Musa, Mali controlled gold routes across the western Sahel. Power rested on cavalry, river towns, and tribute more than on a single famous battle. Musa’s hajj of 1324 advertised Mali’s wealth.",
+    "cost": "Imperial expansion and slave-raiding still marked Sahelian warfare. The pilgrimage itself is not a war event.",
+    "noteworthy": false,
+    "causes": [],
+    "foreshadows": [],
+    "sources": [
+      "Ibn Battuta; al-Umari; Ibn Khaldun"
+    ]
+  },
+  {
+    "id": "hundred-years",
+    "title": "Hundred Years’ War",
+    "start": 1337,
+    "end": 1453,
+    "kind": "war",
+    "region": "Europe",
+    "place": "France and England",
+    "lat": 48.85,
+    "lon": 2.35,
+    "summary": "England and France fought a long series of wars over the French crown, land, and sovereignty. English longbow victories at Crécy, Poitiers, and Agincourt did not prevent a French recovery aided by Joan of Arc and stronger royal finance.",
+    "cost": "Armies lived off the French countryside. The Jacquerie, sieges, and later civil strife added civilian deaths. The Black Death overlapped the war.",
+    "noteworthy": true,
+    "causes": [],
+    "foreshadows": [
+      {
+        "year": 1453,
+        "id": "castillon",
+        "note": "Later outcome: French victory at Castillon in 1453 ended English mainland holdings except Calais."
+      }
+    ],
+    "sources": [
+      "Froissart; later French and English chronicles"
+    ]
+  },
+  {
+    "id": "black-death",
+    "title": "Black Death",
+    "start": 1346,
+    "end": 1353,
+    "kind": "other",
+    "region": "Global",
+    "place": "Eurasia and North Africa",
+    "lat": 45.0,
+    "lon": 35.0,
+    "summary": "Plague spread from Central Asia across the Mediterranean, Europe, and the Middle East. It was not a war, but it killed soldiers, taxpayers, and laborers, and it changed wages, recruitment, and the politics of armies.",
+    "cost": "Death tolls of one third or more of some regional populations are commonly cited. Exact global totals are unknown.",
+    "noteworthy": true,
+    "causes": [],
+    "foreshadows": [],
+    "sources": [
+      "Contemporary chronicles; modern demographic studies"
+    ]
+  },
+  {
+    "id": "timur",
+    "title": "Campaigns of Timur",
+    "start": 1370,
+    "end": 1405,
+    "kind": "campaign",
+    "region": "Central Asia",
+    "place": "From Transoxiana to Delhi, Damascus, and Ankara",
+    "lat": 39.65,
+    "lon": 66.96,
+    "summary": "Timur built an empire by campaigns of extreme violence against cities that resisted. He defeated the Golden Horde, sacked Delhi in 1398, took Damascus, and beat the Ottomans at Ankara in 1402.",
+    "cost": "City massacres were deliberate. Delhi, Isfahan, and other cities suffered mass killings.",
+    "noteworthy": true,
+    "causes": [],
+    "foreshadows": [
+      {
+        "year": 1402,
+        "id": "ankara-1402",
+        "note": "Later outcome: Timur’s victory at Ankara briefly broke Ottoman expansion."
+      }
+    ],
+    "sources": [
+      "Yazdi; Ibn Arabshah; Delhi chronicles"
+    ]
+  },
+  {
+    "id": "ankara-1402",
+    "title": "Battle of Ankara",
+    "start": 1402,
+    "end": 1402,
+    "kind": "battle",
+    "region": "Middle East",
+    "place": "Ankara",
+    "lat": 39.93,
+    "lon": 32.86,
+    "summary": "Timur defeated and captured the Ottoman sultan Bayezid I. Ottoman expansion paused during an interregnum, then resumed.",
+    "cost": "The Ottoman army was broken. Anatolia was partitioned among Bayezid’s sons.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1370,
+        "id": "timur",
+        "note": "Ankara was the western climax of Timur’s campaigns."
+      }
+    ],
+    "foreshadows": [
+      {
+        "year": 1453,
+        "id": "constantinople-1453",
+        "note": "Later outcome: after recovery, the Ottomans took Constantinople in 1453."
+      }
+    ],
+    "sources": [
+      "Ottoman and Timurid chronicles"
+    ]
+  },
+  {
+    "id": "ming-founded",
+    "title": "Ming dynasty founded",
+    "start": 1368,
+    "end": 1368,
+    "kind": "empire",
+    "region": "East Asia",
+    "place": "China",
+    "lat": 32.06,
+    "lon": 118.8,
+    "summary": "Zhu Yuanzhang, the Hongwu emperor, drove the Yuan from China and founded the Ming. Early Ming rule rebuilt walls, tax systems, and a large hereditary military.",
+    "cost": "The late Yuan wars had already devastated parts of China.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1276,
+        "id": "song-falls",
+        "note": "Mongol Yuan rule had followed the Song conquest."
+      }
+    ],
+    "foreshadows": [
+      {
+        "year": 1449,
+        "id": "tumu",
+        "note": "Later outcome: the Ming later suffered a shocking defeat by the Oirat at Tumu."
+      }
+    ],
+    "sources": [
+      "Mingshi"
+    ]
+  },
+  {
+    "id": "tumu",
+    "title": "Tumu Crisis",
+    "start": 1449,
+    "end": 1449,
+    "kind": "battle",
+    "region": "East Asia",
+    "place": "Tumu, north China",
+    "lat": 40.4,
+    "lon": 115.6,
+    "summary": "The Oirat Mongols captured the Zhengtong emperor. Beijing held. The crisis exposed weaknesses in Ming frontier command.",
+    "cost": "A large Ming army was destroyed. The emperor’s capture was a political shock.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1368,
+        "id": "ming-founded",
+        "note": "The Ming had inherited a long northern frontier war with Mongol powers."
+      }
+    ],
+    "foreshadows": [],
+    "sources": [
+      "Mingshi"
+    ]
+  },
+  {
+    "id": "constantinople-1453",
+    "title": "Ottoman conquest of Constantinople",
+    "start": 1453,
+    "end": 1453,
+    "kind": "battle",
+    "region": "Europe",
+    "place": "Constantinople",
+    "lat": 41.01,
+    "lon": 28.98,
+    "summary": "Mehmed II took Constantinople with a large army and cannon. The Byzantine Empire ended. The city became the Ottoman capital. Greek scholars and texts moved west, and European states looked harder at Atlantic routes.",
+    "cost": "The siege and sack killed and enslaved many inhabitants. The city was then resettled by Ottoman order.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1071,
+        "id": "manzikert",
+        "note": "Byzantine loss of Anatolia had begun a long retreat."
+      },
+      {
+        "year": 1402,
+        "id": "ankara-1402",
+        "note": "Ottoman recovery after Ankara restored the drive toward the city."
+      }
+    ],
+    "foreshadows": [
+      {
+        "year": 1529,
+        "id": "vienna-1529",
+        "note": "Later outcome: Ottoman armies later besieged Vienna in 1529."
+      },
+      {
+        "year": 1498,
+        "id": "da-gama",
+        "note": "Later outcome: Portuguese voyages around Africa opened Indian Ocean war and trade without crossing Ottoman lands."
+      }
+    ],
+    "sources": [
+      "Kritoboulos; Doukas; Ottoman chronicles"
+    ]
+  },
+  {
+    "id": "castillon",
+    "title": "Battle of Castillon",
+    "start": 1453,
+    "end": 1453,
+    "kind": "battle",
+    "region": "Europe",
+    "place": "Castillon, France",
+    "lat": 44.85,
+    "lon": -0.05,
+    "summary": "French artillery helped defeat an English army. The Hundred Years’ War ended in practice. Calais remained English until 1558.",
+    "cost": "The battle itself was limited. The war’s longer cost had fallen on French civilians for generations.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1337,
+        "id": "hundred-years",
+        "note": "Castillon closed the long Anglo-French war."
+      }
+    ],
+    "foreshadows": [],
+    "sources": [
+      "French and English chronicles"
+    ]
+  },
+  {
+    "id": "reconquista-granada",
+    "title": "Fall of Granada",
+    "start": 1492,
+    "end": 1492,
+    "kind": "empire",
+    "region": "Europe",
+    "place": "Granada",
+    "lat": 37.18,
+    "lon": -3.6,
+    "summary": "The Catholic Monarchs took Granada, ending the last Muslim kingdom in Iberia. The same year, Columbus sailed west, and Jews were expelled from Spain. Muslims faced forced conversion later.",
+    "cost": "The war for Granada was the last stage of a centuries-long frontier. Expulsion and later persecution followed conquest.",
+    "noteworthy": true,
+    "causes": [],
+    "foreshadows": [
+      {
+        "year": 1492,
+        "id": "columbus-1492",
+        "note": "Later outcome: Atlantic expansion began the same year as Granada’s fall."
+      }
+    ],
+    "sources": [
+      "Christian and Muslim chronicles of the Granada war"
+    ]
+  },
+  {
+    "id": "columbus-1492",
+    "title": "Columbus reaches the Caribbean",
+    "start": 1492,
+    "end": 1492,
+    "kind": "other",
+    "region": "Americas",
+    "place": "Caribbean",
+    "lat": 24.0,
+    "lon": -74.5,
+    "summary": "Columbus’s voyage opened sustained European invasion of the Americas. It was not a battle, but it began wars of conquest, enslavement, and demographic collapse.",
+    "cost": "Indigenous deaths from violence, forced labor, and introduced disease became catastrophic in the following century.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1492,
+        "id": "reconquista-granada",
+        "note": "Iberian crusading and Atlantic expansion were politically linked in 1492."
+      }
+    ],
+    "foreshadows": [
+      {
+        "year": 1521,
+        "id": "tenochtitlan",
+        "note": "Later outcome: Spanish-led forces took Tenochtitlan in 1521."
+      },
+      {
+        "year": 1533,
+        "id": "inca-fall",
+        "note": "Later outcome: the Inca Empire was broken in the 1530s."
+      }
+    ],
+    "sources": [
+      "Columbus’s journal in later copies; Indigenous and Spanish accounts of the aftermath"
+    ]
+  },
+  {
+    "id": "da-gama",
+    "title": "Vasco da Gama reaches India",
+    "start": 1498,
+    "end": 1498,
+    "kind": "other",
+    "region": "South Asia",
+    "place": "Calicut",
+    "lat": 11.25,
+    "lon": 75.78,
+    "summary": "A Portuguese fleet reached Calicut by sailing around Africa. Portugal then used armed ships to break into Indian Ocean trade. Naval cannon, not only commerce, decided many encounters.",
+    "cost": "Portuguese bombardments of coastal towns began soon after. Local merchants and rulers faced a new kind of sea war.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1453,
+        "id": "constantinople-1453",
+        "note": "Ottoman control of eastern Mediterranean routes was one spur to Atlantic and African voyages."
+      }
+    ],
+    "foreshadows": [],
+    "sources": [
+      "Portuguese voyage accounts; Indian Ocean chronicles"
+    ]
+  },
+  {
+    "id": "tenochtitlan",
+    "title": "Fall of Tenochtitlan",
+    "start": 1521,
+    "end": 1521,
+    "kind": "battle",
+    "region": "Americas",
+    "place": "Tenochtitlan (Mexico City)",
+    "lat": 19.43,
+    "lon": -99.13,
+    "summary": "Hernán Cortés, with a large Indigenous coalition, especially Tlaxcalans, took the Mexica capital after siege, smallpox, and fighting on the causeways. The Aztec Empire collapsed.",
+    "cost": "The siege killed many defenders and civilians. Smallpox had already struck the city. Conquest was a coalition war, not a handful of Spaniards alone.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1492,
+        "id": "columbus-1492",
+        "note": "Caribbean conquest and disease preceded the Mexican campaign."
+      }
+    ],
+    "foreshadows": [],
+    "sources": [
+      "Florentine Codex; Bernal Díaz; Cortés’s letters"
+    ]
+  },
+  {
+    "id": "inca-fall",
+    "title": "Spanish invasion of the Inca Empire",
+    "start": 1532,
+    "end": 1572,
+    "kind": "campaign",
+    "region": "Americas",
+    "place": "Cajamarca and the Andes",
+    "lat": -7.16,
+    "lon": -78.51,
+    "summary": "Francisco Pizarro captured the Inca ruler Atahualpa at Cajamarca in 1532. Civil war among Inca factions, disease, and Spanish arms broke the empire. Resistance continued for decades, ending with the fall of Vilcabamba in 1572.",
+    "cost": "Andean populations collapsed from violence, labor drafts, and epidemic disease.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1492,
+        "id": "columbus-1492",
+        "note": "The Andean invasion followed the wider Spanish conquest of the Americas."
+      }
+    ],
+    "foreshadows": [],
+    "sources": [
+      "Cieza de León; Titu Cusi; Spanish chronicles"
+    ]
+  },
+  {
+    "id": "mohacs",
+    "title": "Battle of Mohács",
+    "start": 1526,
+    "end": 1526,
+    "kind": "battle",
+    "region": "Europe",
+    "place": "Mohács, Hungary",
+    "lat": 45.99,
+    "lon": 18.68,
+    "summary": "Suleiman I defeated and killed King Louis II of Hungary. Hungary was partitioned. Ottoman power reached deep into central Europe.",
+    "cost": "The Hungarian royal army was destroyed. Occupation and later sieges followed.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1453,
+        "id": "constantinople-1453",
+        "note": "Ottoman expansion continued after the fall of Constantinople."
+      }
+    ],
+    "foreshadows": [
+      {
+        "year": 1529,
+        "id": "vienna-1529",
+        "note": "Later outcome: Suleiman besieged Vienna in 1529."
+      }
+    ],
+    "sources": [
+      "Ottoman and Hungarian chronicles"
+    ]
+  },
+  {
+    "id": "panipat-1526",
+    "title": "First Battle of Panipat",
+    "start": 1526,
+    "end": 1526,
+    "kind": "battle",
+    "region": "South Asia",
+    "place": "Panipat, India",
+    "lat": 29.39,
+    "lon": 76.97,
+    "summary": "Babur defeated Ibrahim Lodi with cavalry and gunpowder weapons. The Mughal Empire began in northern India.",
+    "cost": "The Lodi army was broken. Mughal consolidation took further wars.",
+    "noteworthy": true,
+    "causes": [],
+    "foreshadows": [
+      {
+        "year": 1556,
+        "id": "panipat-1556",
+        "note": "Later outcome: Akbar’s forces won a second battle at Panipat in 1556."
+      }
+    ],
+    "sources": [
+      "Baburnama"
+    ]
+  },
+  {
+    "id": "vienna-1529",
+    "title": "First Ottoman siege of Vienna",
+    "start": 1529,
+    "end": 1529,
+    "kind": "battle",
+    "region": "Europe",
+    "place": "Vienna",
+    "lat": 48.21,
+    "lon": 16.37,
+    "summary": "Suleiman’s army besieged Vienna and withdrew. The city became a lasting Habsburg frontier fortress against the Ottomans.",
+    "cost": "The campaign ravaged the Hungarian and Austrian approaches.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1526,
+        "id": "mohacs",
+        "note": "Mohács opened the road toward Vienna."
+      }
+    ],
+    "foreshadows": [
+      {
+        "year": 1683,
+        "id": "vienna-1683",
+        "note": "Later outcome: a second great Ottoman siege of Vienna failed in 1683."
+      }
+    ],
+    "sources": [
+      "Habsburg and Ottoman accounts"
+    ]
+  },
+  {
+    "id": "panipat-1556",
+    "title": "Second Battle of Panipat",
+    "start": 1556,
+    "end": 1556,
+    "kind": "battle",
+    "region": "South Asia",
+    "place": "Panipat, India",
+    "lat": 29.39,
+    "lon": 76.97,
+    "summary": "Akbar’s regent Bairam Khan defeated Hemu. Mughal rule in north India was secured.",
+    "cost": "The battle restored Mughal fortunes after Humayun’s death.",
+    "noteworthy": false,
+    "causes": [
+      {
+        "year": 1526,
+        "id": "panipat-1526",
+        "note": "Babur’s victory had founded the dynasty that Akbar inherited."
+      }
+    ],
+    "foreshadows": [],
+    "sources": [
+      "Akbarnama"
+    ]
+  },
+  {
+    "id": "lepanto",
+    "title": "Battle of Lepanto",
+    "start": 1571,
+    "end": 1571,
+    "kind": "battle",
+    "region": "Europe",
+    "place": "Gulf of Patras",
+    "lat": 38.25,
+    "lon": 21.3,
+    "summary": "A Holy League fleet, mainly Spanish, Venetian, and papal, defeated the Ottoman fleet. Galley warfare still decided the day. Ottoman sea power recovered enough to take Cyprus and later rebuild a fleet.",
+    "cost": "Tens of thousands of oarsmen and soldiers were killed, wounded, or captured. Many galley rowers were enslaved.",
+    "noteworthy": true,
+    "causes": [],
+    "foreshadows": [],
+    "sources": [
+      "Venetian, Spanish, and Ottoman accounts"
+    ]
+  },
+  {
+    "id": "armada",
+    "title": "Spanish Armada campaign",
+    "start": 1588,
+    "end": 1588,
+    "kind": "campaign",
+    "region": "Europe",
+    "place": "English Channel and British Isles",
+    "lat": 50.0,
+    "lon": -4.0,
+    "summary": "Philip II sent a fleet to escort an invasion of England. English ships, Dutch help, and storms broke the campaign. Spain remained a major power; the defeat was not the sudden end of Spanish sea strength.",
+    "cost": "Many Spanish sailors died in battle, wrecks, and on the Irish coast.",
+    "noteworthy": true,
+    "causes": [],
+    "foreshadows": [],
+    "sources": [
+      "Spanish and English state papers; contemporary narratives"
+    ]
+  },
+  {
+    "id": "imjin",
+    "title": "Imjin War",
+    "start": 1592,
+    "end": 1598,
+    "kind": "war",
+    "region": "East Asia",
+    "place": "Korea",
+    "lat": 37.57,
+    "lon": 126.98,
+    "summary": "Toyotomi Hideyoshi invaded Korea. Japanese armies took Seoul and Pyongyang. Joseon resistance, Korean naval victories under Yi Sun-sin, and Ming intervention drove the war into a long stalemate. Japan withdrew after Hideyoshi’s death.",
+    "cost": "Korea was devastated. Civilians were killed, enslaved, and starved. The war weakened Ming finances.",
+    "noteworthy": true,
+    "causes": [],
+    "foreshadows": [
+      {
+        "year": 1600,
+        "id": "sekigahara",
+        "note": "Later outcome: Hideyoshi’s death and the Korean failure fed the struggle that ended at Sekigahara."
+      }
+    ],
+    "sources": [
+      "Joseon annals; Ming records; Japanese campaign accounts"
+    ]
+  },
+  {
+    "id": "sekigahara",
+    "title": "Battle of Sekigahara",
+    "start": 1600,
+    "end": 1600,
+    "kind": "battle",
+    "region": "East Asia",
+    "place": "Sekigahara, Japan",
+    "lat": 35.37,
+    "lon": 136.47,
+    "summary": "Tokugawa Ieyasu defeated a western coalition. The Tokugawa shogunate followed in 1603 and lasted until 1868.",
+    "cost": "The battle was short and decisive. It closed the age of unification wars.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1592,
+        "id": "imjin",
+        "note": "The Korean war had strained Hideyoshi’s coalition."
+      }
+    ],
+    "foreshadows": [],
+    "sources": [
+      "Japanese chronicles of the unification wars"
+    ]
+  },
+  {
+    "id": "thirty-years",
+    "title": "Thirty Years’ War",
+    "start": 1618,
+    "end": 1648,
+    "kind": "war",
+    "region": "Europe",
+    "place": "Central Europe",
+    "lat": 50.08,
+    "lon": 14.44,
+    "summary": "A Bohemian revolt widened into a European war involving the Habsburgs, German princes, Denmark, Sweden, France, and others. Religion, dynastic power, and the constitution of the Holy Roman Empire were all at stake. The Peace of Westphalia ended the war in 1648.",
+    "cost": "Parts of Germany lost a large share of their population to battle, famine, and disease. Armies lived by plunder.",
+    "noteworthy": true,
+    "causes": [],
+    "foreshadows": [
+      {
+        "year": 1648,
+        "id": "westphalia",
+        "note": "Later outcome: the Peace of Westphalia settled the war and is often treated as a marker in the history of European states."
+      }
+    ],
+    "sources": [
+      "Contemporary pamphlets and chronicles; modern syntheses"
+    ]
+  },
+  {
+    "id": "westphalia",
+    "title": "Peace of Westphalia",
+    "start": 1648,
+    "end": 1648,
+    "kind": "treaty",
+    "region": "Europe",
+    "place": "Münster and Osnabrück",
+    "lat": 51.96,
+    "lon": 7.63,
+    "summary": "Treaties ended the Thirty Years’ War and the Eighty Years’ War between Spain and the Dutch Republic. Historians debate how far Westphalia created the modern state system. It did confirm a more plural European order and Swiss and Dutch independence in legal form.",
+    "cost": "The peace stopped a war that had killed millions. It did not end European war.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1618,
+        "id": "thirty-years",
+        "note": "The treaties closed the Thirty Years’ War."
+      }
+    ],
+    "foreshadows": [],
+    "sources": [
+      "Texts of the Münster and Osnabrück treaties"
+    ]
+  },
+  {
+    "id": "qing-ming",
+    "title": "Qing conquest of Ming China",
+    "start": 1644,
+    "end": 1683,
+    "kind": "empire",
+    "region": "East Asia",
+    "place": "China",
+    "lat": 39.9,
+    "lon": 116.4,
+    "summary": "After rebel armies took Beijing and the Chongzhen emperor died, Qing forces entered China. Ming resistance continued in the south and on Taiwan until 1683. The conquest included massacres in cities that resisted, such as Yangzhou.",
+    "cost": "The Ming-Qing transition killed millions through war, famine, and epidemic. Regional studies give very high death tolls.",
+    "noteworthy": true,
+    "causes": [],
+    "foreshadows": [],
+    "sources": [
+      "Qing and Ming records; local gazetteers"
+    ]
+  },
+  {
+    "id": "vienna-1683",
+    "title": "Second siege of Vienna and the Great Turkish War",
+    "start": 1683,
+    "end": 1699,
+    "kind": "war",
+    "region": "Europe",
+    "place": "Vienna and Hungary",
+    "lat": 48.21,
+    "lon": 16.37,
+    "summary": "An Ottoman army besieged Vienna. A relief army including Polish forces under John III Sobieski broke the siege. The Habsburgs then reconquered most of Hungary. The war ended with the Treaty of Karlowitz in 1699.",
+    "cost": "The siege and the Hungarian campaigns killed soldiers and civilians across the frontier.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1529,
+        "id": "vienna-1529",
+        "note": "Vienna had already been the symbolic Habsburg-Ottoman frontier since 1529."
+      }
+    ],
+    "foreshadows": [],
+    "sources": [
+      "Habsburg, Polish, and Ottoman accounts; Treaty of Karlowitz"
+    ]
+  },
+  {
+    "id": "glorious-revolution",
+    "title": "Glorious Revolution and the Nine Years’ War",
+    "start": 1688,
+    "end": 1697,
+    "kind": "war",
+    "region": "Europe",
+    "place": "Britain, Ireland, and western Europe",
+    "lat": 51.5,
+    "lon": -0.13,
+    "summary": "William of Orange took the English throne. Jacobite war in Ireland followed, including the Boyne. England joined a European coalition against Louis XIV.",
+    "cost": "Irish campaigns and continental war added to the cost of Louis XIV’s wars.",
+    "noteworthy": false,
+    "causes": [],
+    "foreshadows": [],
+    "sources": [
+      "English, Irish, and French state papers"
+    ]
+  },
+  {
+    "id": "spanish-succession",
+    "title": "War of the Spanish Succession",
+    "start": 1701,
+    "end": 1714,
+    "kind": "war",
+    "region": "Europe",
+    "place": "Europe and overseas colonies",
+    "lat": 40.42,
+    "lon": -3.7,
+    "summary": "European powers fought over whether a Bourbon would hold Spain and its empire. Marlborough’s campaigns and French recovery ended in the Utrecht settlement, which limited Bourbon union of France and Spain and gave Britain Gibraltar, Minorca, and the asiento slave-trading contract.",
+    "cost": "Battles such as Blenheim and Malplaquet were costly. The asiento clause tied the peace to the Atlantic slave trade.",
+    "noteworthy": true,
+    "causes": [],
+    "foreshadows": [],
+    "sources": [
+      "Treaty of Utrecht; campaign histories"
+    ]
+  },
+  {
+    "id": "nantu",
+    "title": "Qing consolidation and the High Qing wars",
+    "start": 1683,
+    "end": 1760,
+    "kind": "campaign",
+    "region": "East Asia",
+    "place": "China, Mongolia, Xinjiang, Tibet",
+    "lat": 39.9,
+    "lon": 116.4,
+    "summary": "After taking Taiwan, the Qing fought the Zunghar Mongols and extended control into Tibet, Mongolia, and Xinjiang. The empire reached its greatest territorial extent in the 18th century.",
+    "cost": "The Zunghar wars were extremely destructive on the steppe. Qing sources and later research describe near-destruction of the Zunghar polity.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1644,
+        "id": "qing-ming",
+        "note": "Qing rule in China was the base for later Inner Asian campaigns."
+      }
+    ],
+    "foreshadows": [],
+    "sources": [
+      "Qing records; modern studies of the Zunghar wars"
+    ]
+  },
+  {
+    "id": "seven-years",
+    "title": "Seven Years’ War",
+    "start": 1756,
+    "end": 1763,
+    "kind": "war",
+    "region": "Global",
+    "place": "Europe, Americas, Africa, Asia",
+    "lat": 52.5,
+    "lon": 13.4,
+    "summary": "A world war joined Prussia’s struggle with Austria, Russia, and France to Anglo-French fighting in North America, the Caribbean, West Africa, India, and the Philippines. Britain emerged with Canada and a stronger position in India. Prussia survived.",
+    "cost": "European battles and colonial campaigns killed widely. The war’s debts helped unsettle Britain’s American colonies and the French monarchy.",
+    "noteworthy": true,
+    "causes": [],
+    "foreshadows": [
+      {
+        "year": 1757,
+        "id": "plassey",
+        "note": "Later outcome: Plassey in 1757 opened East India Company territorial power in Bengal."
+      },
+      {
+        "year": 1775,
+        "id": "american-revolution",
+        "note": "Later outcome: British war debts and imperial policy fed the American Revolution."
+      }
+    ],
+    "sources": [
+      "Treaty of Paris 1763; Frederick II’s writings; colonial campaign records"
+    ]
+  },
+  {
+    "id": "plassey",
+    "title": "Battle of Plassey",
+    "start": 1757,
+    "end": 1757,
+    "kind": "battle",
+    "region": "South Asia",
+    "place": "Plassey, Bengal",
+    "lat": 23.8,
+    "lon": 88.25,
+    "summary": "Robert Clive’s East India Company force defeated Siraj-ud-Daulah, with key Bengali commanders withholding support. Company rule in Bengal followed.",
+    "cost": "The battle itself was small. Company extraction afterward contributed to famine, including the Bengal famine of 1770.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1756,
+        "id": "seven-years",
+        "note": "Plassey sat inside the wider Anglo-French war."
+      }
+    ],
+    "foreshadows": [
+      {
+        "year": 1857,
+        "id": "india-1857",
+        "note": "Later outcome: Company rule later faced the uprising of 1857."
+      }
+    ],
+    "sources": [
+      "Company and Persian-language accounts; modern histories of Bengal"
+    ]
+  },
+  {
+    "id": "american-revolution",
+    "title": "American Revolutionary War",
+    "start": 1775,
+    "end": 1783,
+    "kind": "war",
+    "region": "Americas",
+    "place": "Thirteen Colonies and wider Atlantic",
+    "lat": 39.95,
+    "lon": -75.16,
+    "summary": "Thirteen British colonies rebelled and, with French, Spanish, and Dutch help, won independence. The war was also a civil war among colonists and involved Native nations choosing sides or fighting for their own survival.",
+    "cost": "Battle deaths were only part of the toll. Disease, displacement of Loyalists, and attacks on Native communities added to the cost.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1756,
+        "id": "seven-years",
+        "note": "The Seven Years’ War left Britain with debts and a larger American empire to govern."
+      }
+    ],
+    "foreshadows": [
+      {
+        "year": 1789,
+        "id": "french-revolution",
+        "note": "Later outcome: French intervention helped American independence and worsened French finances, one background to 1789."
+      },
+      {
+        "year": 1804,
+        "id": "haiti-independence",
+        "note": "Later outcome: revolutionary ideas and imperial war also shaped the Haitian Revolution."
+      }
+    ],
+    "sources": [
+      "Declaration of Independence; Treaty of Paris 1783; military records"
+    ]
+  },
+  {
+    "id": "french-revolution",
+    "title": "French Revolution and revolutionary wars",
+    "start": 1789,
+    "end": 1799,
+    "kind": "war",
+    "region": "Europe",
+    "place": "France and Europe",
+    "lat": 48.85,
+    "lon": 2.35,
+    "summary": "The French Revolution overthrew the monarchy and led to wars against European coalitions. Mass conscription, the levée en masse, and political terror changed the scale of war. Napoleon rose as a general of the Republic.",
+    "cost": "The Vendée war, foreign campaigns, and political executions killed large numbers of civilians and soldiers.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1775,
+        "id": "american-revolution",
+        "note": "French debts from the American war were one pressure on the monarchy."
+      }
+    ],
+    "foreshadows": [
+      {
+        "year": 1803,
+        "id": "napoleonic-wars",
+        "note": "Later outcome: Napoleon’s empire carried revolutionary and imperial war across Europe."
+      }
+    ],
+    "sources": [
+      "Revolutionary decrees; contemporary accounts; campaign records"
+    ]
+  },
+  {
+    "id": "haiti-independence",
+    "title": "Haitian Revolution",
+    "start": 1791,
+    "end": 1804,
+    "kind": "uprising",
+    "region": "Americas",
+    "place": "Saint-Domingue / Haiti",
+    "lat": 18.54,
+    "lon": -72.34,
+    "summary": "Enslaved people in France’s richest Caribbean colony rose in 1791. Toussaint Louverture and later Jean-Jacques Dessalines led a war against French, Spanish, and British forces. Haiti declared independence in 1804.",
+    "cost": "The war was among the deadliest in the Americas. French expeditionary losses to fighting and yellow fever were severe. The plantation system was destroyed.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1789,
+        "id": "french-revolution",
+        "note": "Revolutionary France’s debates over rights and slavery formed part of the background."
+      }
+    ],
+    "foreshadows": [],
+    "sources": [
+      "Haitian and French records; contemporary pamphlets"
+    ]
+  },
+  {
+    "id": "napoleonic-wars",
+    "title": "Napoleonic Wars",
+    "start": 1803,
+    "end": 1815,
+    "kind": "war",
+    "region": "Europe",
+    "place": "Europe, Egypt, and the Atlantic",
+    "lat": 48.85,
+    "lon": 2.35,
+    "summary": "Napoleon’s France fought shifting coalitions. Victories at Austerlitz and elsewhere built a continental empire. The Peninsular War, the 1812 invasion of Russia, and the 1813–14 campaigns broke it. Napoleon returned in 1815 and was defeated at Waterloo.",
+    "cost": "Deaths across the wars are counted in the millions, including civilians killed by foraging, siege, and reprisal. The Russian campaign destroyed most of the Grande Armée.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1789,
+        "id": "french-revolution",
+        "note": "Napoleon inherited the revolutionary wars and remade them as imperial campaigns."
+      }
+    ],
+    "foreshadows": [
+      {
+        "year": 1812,
+        "id": "russia-1812",
+        "note": "Later outcome: the 1812 Russian campaign was the turning disaster."
+      },
+      {
+        "year": 1815,
+        "id": "waterloo",
+        "note": "Later outcome: Waterloo ended the Hundred Days."
+      },
+      {
+        "year": 1815,
+        "id": "vienna-congress",
+        "note": "Later outcome: the Congress of Vienna tried to rebuild a European order."
+      }
+    ],
+    "sources": [
+      "Napoleonic bulletins, to be read with care; coalition records; Clausewitz, On War, written from this experience"
+    ]
+  },
+  {
+    "id": "russia-1812",
+    "title": "Napoleon’s invasion of Russia",
+    "start": 1812,
+    "end": 1812,
+    "kind": "campaign",
+    "region": "Europe",
+    "place": "From the Niemen to Moscow",
+    "lat": 55.75,
+    "lon": 37.62,
+    "summary": "Napoleon invaded Russia with a huge multinational army, took Moscow, and retreated in winter. Russian strategy, distance, supply failure, and climate destroyed the invasion.",
+    "cost": "Hundreds of thousands of soldiers died. Russian civilians suffered occupation, fire, and scorched-earth losses.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1803,
+        "id": "napoleonic-wars",
+        "note": "The invasion was the high-water mark of Napoleonic continental war."
+      }
+    ],
+    "foreshadows": [
+      {
+        "year": 1815,
+        "id": "waterloo",
+        "note": "Later outcome: the disaster of 1812 opened the campaigns that ended at Waterloo."
+      }
+    ],
+    "sources": [
+      "Russian and French campaign records; Clausewitz, who served in 1812"
+    ]
+  },
+  {
+    "id": "waterloo",
+    "title": "Waterloo and the end of the Napoleonic Wars",
+    "start": 1815,
+    "end": 1815,
+    "kind": "battle",
+    "region": "Europe",
+    "place": "Waterloo",
+    "lat": 50.68,
+    "lon": 4.41,
+    "summary": "British, Dutch, and German forces under Wellington, joined by Prussians under Blücher, defeated Napoleon. The Hundred Days ended. Napoleon was exiled to Saint Helena.",
+    "cost": "The day’s fighting was intense. The wider war’s cost had already been paid across Europe.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1812,
+        "id": "russia-1812",
+        "note": "The Russian campaign began the unraveling of Napoleon’s empire."
+      }
+    ],
+    "foreshadows": [
+      {
+        "year": 1815,
+        "id": "vienna-congress",
+        "note": "Later outcome: the Vienna settlement framed European diplomacy after the wars."
+      }
+    ],
+    "sources": [
+      "Coalition after-action reports; contemporary accounts"
+    ]
+  },
+  {
+    "id": "vienna-congress",
+    "title": "Congress of Vienna",
+    "start": 1814,
+    "end": 1815,
+    "kind": "treaty",
+    "region": "Europe",
+    "place": "Vienna",
+    "lat": 48.21,
+    "lon": 16.37,
+    "summary": "The victorious powers redrew Europe, restored many dynasties, and created a concert system meant to prevent another hegemonic war. The settlement ignored liberal and national movements that later shook it.",
+    "cost": "The congress ended a generation of war. It also restored conservative rule over many peoples.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1803,
+        "id": "napoleonic-wars",
+        "note": "The congress settled the Napoleonic Wars."
+      }
+    ],
+    "foreshadows": [
+      {
+        "year": 1848,
+        "id": "revolutions-1848",
+        "note": "Later outcome: the 1848 revolutions challenged the Vienna order."
+      },
+      {
+        "year": 1914,
+        "id": "ww1",
+        "note": "Later outcome: great-power war on a continental scale returned in 1914, after the concert system had broken down."
+      }
+    ],
+    "sources": [
+      "Final Act of the Congress of Vienna"
+    ]
+  },
+  {
+    "id": "latin-american-independence",
+    "title": "Spanish American wars of independence",
+    "start": 1810,
+    "end": 1826,
+    "kind": "war",
+    "region": "Americas",
+    "place": "Spanish America",
+    "lat": -12.05,
+    "lon": -77.04,
+    "summary": "Creole and popular armies fought Spanish royalists across South and Central America. Leaders included Bolívar, San Martín, and many regional commanders. Brazil’s separation from Portugal followed a different path.",
+    "cost": "Wars of independence killed soldiers and civilians and left new republics with weak institutions and later civil wars.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1808,
+        "id": "napoleon-spain",
+        "note": "Napoleon’s seizure of the Spanish crown opened the imperial crisis."
+      }
+    ],
+    "foreshadows": [],
+    "sources": [
+      "Independence-era proclamations; military records"
+    ]
+  },
+  {
+    "id": "napoleon-spain",
+    "title": "Napoleon invades Spain",
+    "start": 1808,
+    "end": 1808,
+    "kind": "campaign",
+    "region": "Europe",
+    "place": "Spain",
+    "lat": 40.42,
+    "lon": -3.7,
+    "summary": "Napoleon forced the Spanish Bourbons aside and placed his brother Joseph on the throne. Popular resistance and the Peninsular War followed. Spanish American elites faced a legitimacy crisis.",
+    "cost": "The Peninsular War became a grinding conflict of regular armies and guerrillas.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1803,
+        "id": "napoleonic-wars",
+        "note": "The invasion was part of Napoleon’s continental system."
+      }
+    ],
+    "foreshadows": [
+      {
+        "year": 1810,
+        "id": "latin-american-independence",
+        "note": "Later outcome: the Spanish imperial crisis fed independence wars in the Americas."
+      }
+    ],
+    "sources": [
+      "Spanish and French records"
+    ]
+  },
+  {
+    "id": "revolutions-1848",
+    "title": "Revolutions of 1848",
+    "start": 1848,
+    "end": 1849,
+    "kind": "uprising",
+    "region": "Europe",
+    "place": "European cities from Paris to Vienna",
+    "lat": 48.85,
+    "lon": 2.35,
+    "summary": "Liberal, national, and social revolutions shook France, the German and Italian states, the Habsburg Empire, and elsewhere. Most were defeated or contained. The Vienna settlement survived in form, but nationalism and the social question remained.",
+    "cost": "Street fighting, especially in Paris, Vienna, and Budapest, killed thousands. Habsburg reconquest of Hungary was particularly harsh.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1815,
+        "id": "vienna-congress",
+        "note": "The 1815 settlement had restored conservative dynasties."
+      }
+    ],
+    "foreshadows": [],
+    "sources": [
+      "Contemporary newspapers; Habsburg and French records"
+    ]
+  },
+  {
+    "id": "opium-war",
+    "title": "First Opium War",
+    "start": 1839,
+    "end": 1842,
+    "kind": "war",
+    "region": "East Asia",
+    "place": "China coast",
+    "lat": 23.13,
+    "lon": 113.26,
+    "summary": "Britain went to war after Qing officials destroyed opium stocks at Canton. Steamships and naval guns forced Qing concessions. The Treaty of Nanjing ceded Hong Kong and opened treaty ports.",
+    "cost": "Chinese military and civilian losses exceeded British losses. The war began a century of unequal treaties.",
+    "noteworthy": true,
+    "causes": [],
+    "foreshadows": [
+      {
+        "year": 1850,
+        "id": "taiping",
+        "note": "Later outcome: Qing weakness after the war formed part of the background to the Taiping civil war."
+      },
+      {
+        "year": 1894,
+        "id": "sino-japanese-1894",
+        "note": "Later outcome: further defeats, including by Japan in 1894–95, deepened the Qing crisis."
+      }
+    ],
+    "sources": [
+      "Treaty of Nanjing; Qing and British records"
+    ]
+  },
+  {
+    "id": "taiping",
+    "title": "Taiping Civil War",
+    "start": 1850,
+    "end": 1864,
+    "kind": "war",
+    "region": "East Asia",
+    "place": "Southern and central China",
+    "lat": 32.06,
+    "lon": 118.8,
+    "summary": "Hong Xiuquan’s Taiping Heavenly Kingdom seized Nanjing and fought the Qing for fourteen years. Regional armies, including Zeng Guofan’s, eventually crushed the Taiping. Other rebellions, including the Nian, overlapped.",
+    "cost": "Death tolls of 20 million or more are commonly cited. The war was one of the deadliest conflicts in history.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1839,
+        "id": "opium-war",
+        "note": "Qing military and fiscal weakness after the Opium War formed part of the setting."
+      }
+    ],
+    "foreshadows": [],
+    "sources": [
+      "Qing records; Taiping documents; modern demographic studies"
+    ]
+  },
+  {
+    "id": "crimea",
+    "title": "Crimean War",
+    "start": 1853,
+    "end": 1856,
+    "kind": "war",
+    "region": "Europe",
+    "place": "Crimea, the Black Sea, and the Baltic",
+    "lat": 44.6,
+    "lon": 33.5,
+    "summary": "Russia fought the Ottoman Empire, Britain, France, and later Sardinia. Siege warfare at Sevastopol, steam logistics, and press reporting marked the war. Disease killed more soldiers than battle.",
+    "cost": "Military deaths were high, largely from sickness. The war exposed administrative failure, especially in British medical care.",
+    "noteworthy": true,
+    "causes": [],
+    "foreshadows": [],
+    "sources": [
+      "Treaty of Paris 1856; medical and military reports"
+    ]
+  },
+  {
+    "id": "india-1857",
+    "title": "Indian uprising of 1857",
+    "start": 1857,
+    "end": 1858,
+    "kind": "uprising",
+    "region": "South Asia",
+    "place": "Northern and central India",
+    "lat": 28.61,
+    "lon": 77.21,
+    "summary": "Sepoy mutiny and wider rebellion challenged East India Company rule. The British Crown took over India in 1858. Reprisals were severe.",
+    "cost": "Fighting, sieges such as Delhi and Lucknow, and reprisal killings caused heavy Indian civilian and military deaths.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1757,
+        "id": "plassey",
+        "note": "Company territorial rule had grown from Bengal after Plassey."
+      }
+    ],
+    "foreshadows": [],
+    "sources": [
+      "British parliamentary papers; Indian accounts; modern histories"
+    ]
+  },
+  {
+    "id": "us-civil-war",
+    "title": "United States Civil War",
+    "start": 1861,
+    "end": 1865,
+    "kind": "war",
+    "region": "Americas",
+    "place": "United States",
+    "lat": 38.9,
+    "lon": -77.04,
+    "summary": "Southern states seceded to preserve slavery. The Union fought to restore the United States and, from 1863, to end slavery. Industrial production, railroads, rifles, and later trench warfare around Petersburg marked the war. Emancipation and Union victory remade the country.",
+    "cost": "About 750,000 soldiers died, a figure revised upward by modern research, plus civilian deaths. Enslaved people seized freedom amid the war.",
+    "noteworthy": true,
+    "causes": [],
+    "foreshadows": [],
+    "sources": [
+      "Official Records; Emancipation Proclamation; contemporary newspapers"
+    ]
+  },
+  {
+    "id": "franco-prussian",
+    "title": "Franco-Prussian War",
+    "start": 1870,
+    "end": 1871,
+    "kind": "war",
+    "region": "Europe",
+    "place": "France and German states",
+    "lat": 48.85,
+    "lon": 2.35,
+    "summary": "Prussia and the German states defeated France. Napoleon III was captured at Sedan. The German Empire was proclaimed at Versailles. France lost Alsace-Lorraine. The Paris Commune followed.",
+    "cost": "Battle deaths were moderate compared with later wars, but the siege of Paris and the Commune’s suppression killed civilians.",
+    "noteworthy": true,
+    "causes": [],
+    "foreshadows": [
+      {
+        "year": 1914,
+        "id": "ww1",
+        "note": "Later outcome: French loss of Alsace-Lorraine and German unification formed part of the long background to 1914."
+      }
+    ],
+    "sources": [
+      "Treaty of Frankfurt; military records"
+    ]
+  },
+  {
+    "id": "meiji",
+    "title": "Meiji Restoration and the Boshin War",
+    "start": 1868,
+    "end": 1869,
+    "kind": "war",
+    "region": "East Asia",
+    "place": "Japan",
+    "lat": 35.68,
+    "lon": 139.76,
+    "summary": "A civil war overthrew the Tokugawa shogunate. The new Meiji government abolished domains, built a conscript army, and later fought China and Russia.",
+    "cost": "The Boshin War was relatively short. The political change remade Japan’s military.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1600,
+        "id": "sekigahara",
+        "note": "Tokugawa rule, founded after Sekigahara, ended in this war."
+      }
+    ],
+    "foreshadows": [
+      {
+        "year": 1894,
+        "id": "sino-japanese-1894",
+        "note": "Later outcome: Meiji Japan later defeated Qing China in 1894–95."
+      },
+      {
+        "year": 1904,
+        "id": "russo-japanese",
+        "note": "Later outcome: Japan later defeated Russia in 1904–05."
+      }
+    ],
+    "sources": [
+      "Meiji-era records; Boshin War accounts"
+    ]
+  },
+  {
+    "id": "zulu-1879",
+    "title": "Anglo-Zulu War",
+    "start": 1879,
+    "end": 1879,
+    "kind": "war",
+    "region": "Africa",
+    "place": "Zululand",
+    "lat": -28.3,
+    "lon": 31.4,
+    "summary": "Britain invaded the Zulu kingdom. Zulu forces destroyed a British column at Isandlwana; Britain later won at Ulundi and broke Zulu independence.",
+    "cost": "Isandlwana was a severe British defeat. The war ended Zulu sovereignty.",
+    "noteworthy": true,
+    "causes": [],
+    "foreshadows": [],
+    "sources": [
+      "British military records; Zulu oral histories in later collections"
+    ]
+  },
+  {
+    "id": "adwa",
+    "title": "Battle of Adwa",
+    "start": 1896,
+    "end": 1896,
+    "kind": "battle",
+    "region": "Africa",
+    "place": "Adwa, Ethiopia",
+    "lat": 14.17,
+    "lon": 38.9,
+    "summary": "Ethiopian forces under Menelik II defeated an Italian invasion. Ethiopia kept its independence during the Scramble for Africa.",
+    "cost": "Italian and Eritrean askari losses were heavy. The victory became a lasting symbol of African resistance to conquest.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1884,
+        "id": "berlin-conference",
+        "note": "The European partition of Africa formed the setting for Italy’s invasion."
+      }
+    ],
+    "foreshadows": [
+      {
+        "year": 1935,
+        "id": "italy-ethiopia",
+        "note": "Later outcome: Fascist Italy invaded Ethiopia again in 1935."
+      }
+    ],
+    "sources": [
+      "Ethiopian and Italian accounts"
+    ]
+  },
+  {
+    "id": "berlin-conference",
+    "title": "Berlin Conference and the partition of Africa",
+    "start": 1884,
+    "end": 1885,
+    "kind": "treaty",
+    "region": "Africa",
+    "place": "Berlin",
+    "lat": 52.52,
+    "lon": 13.4,
+    "summary": "European powers set rules for claiming African territory. The conference did not itself conquer Africa, but it accelerated partition. African states and societies were not represented.",
+    "cost": "Subsequent conquest wars, forced labor, and colonial violence killed large numbers. The Congo Free State became a notorious case of atrocity.",
+    "noteworthy": true,
+    "causes": [],
+    "foreshadows": [
+      {
+        "year": 1896,
+        "id": "adwa",
+        "note": "Later outcome: Ethiopia’s victory at Adwa was a rare check on this partition."
+      },
+      {
+        "year": 1914,
+        "id": "ww1",
+        "note": "Later outcome: African colonies became theaters and recruiting grounds in the First World War."
+      }
+    ],
+    "sources": [
+      "General Act of the Berlin Conference"
+    ]
+  },
+  {
+    "id": "sino-japanese-1894",
+    "title": "First Sino-Japanese War",
+    "start": 1894,
+    "end": 1895,
+    "kind": "war",
+    "region": "East Asia",
+    "place": "Korea, Manchuria, and the Yellow Sea",
+    "lat": 39.0,
+    "lon": 125.7,
+    "summary": "Japan defeated Qing China. The Treaty of Shimonoseki ceded Taiwan and recognized Korean independence from China, which in practice opened Korea to Japanese dominance.",
+    "cost": "Naval and land defeats exposed Qing military weakness after the Self-Strengthening Movement.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1839,
+        "id": "opium-war",
+        "note": "A half-century of Qing military crisis preceded the defeat."
+      },
+      {
+        "year": 1868,
+        "id": "meiji",
+        "note": "Meiji military reform made Japan’s victory possible."
+      }
+    ],
+    "foreshadows": [
+      {
+        "year": 1904,
+        "id": "russo-japanese",
+        "note": "Later outcome: rivalry over Korea and Manchuria led to the Russo-Japanese War."
+      }
+    ],
+    "sources": [
+      "Treaty of Shimonoseki"
+    ]
+  },
+  {
+    "id": "spanish-american",
+    "title": "Spanish–American War",
+    "start": 1898,
+    "end": 1898,
+    "kind": "war",
+    "region": "Americas",
+    "place": "Cuba, Puerto Rico, Philippines, Guam",
+    "lat": 23.13,
+    "lon": -82.38,
+    "summary": "The United States defeated Spain and took overseas colonies. Cuban independence was limited by later US intervention. Filipino forces that had fought Spain then fought the United States.",
+    "cost": "Battle deaths were modest. Disease killed many US soldiers. The Philippine–American War that followed was longer and deadlier.",
+    "noteworthy": true,
+    "causes": [],
+    "foreshadows": [
+      {
+        "year": 1899,
+        "id": "philippine-american",
+        "note": "Later outcome: war between the United States and the Philippine Republic followed."
+      }
+    ],
+    "sources": [
+      "Treaty of Paris 1898"
+    ]
+  },
+  {
+    "id": "philippine-american",
+    "title": "Philippine–American War",
+    "start": 1899,
+    "end": 1902,
+    "kind": "war",
+    "region": "Southeast Asia",
+    "place": "Philippines",
+    "lat": 14.6,
+    "lon": 120.98,
+    "summary": "The United States fought the Philippine Republic and later irregular resistance. US forces used reconcentration and punitive campaigns. The war is often left out of short US narratives of 1898.",
+    "cost": "Filipino civilian deaths from violence, hunger, and disease were very high. Estimates vary widely.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1898,
+        "id": "spanish-american",
+        "note": "US victory over Spain led directly to this war."
+      }
+    ],
+    "foreshadows": [],
+    "sources": [
+      "US military records; Philippine accounts"
+    ]
+  },
+  {
+    "id": "boer-war",
+    "title": "South African War",
+    "start": 1899,
+    "end": 1902,
+    "kind": "war",
+    "region": "Africa",
+    "place": "South Africa",
+    "lat": -29.1,
+    "lon": 26.2,
+    "summary": "Britain fought the Boer republics. After conventional Boer defeats, a guerrilla war followed. Britain used blockhouses and concentration camps for Boer civilians. Black Africans were also interned and used as labor; their deaths in camps were long undercounted.",
+    "cost": "Camp deaths among Boer civilians and Africans numbered in the tens of thousands.",
+    "noteworthy": true,
+    "causes": [],
+    "foreshadows": [],
+    "sources": [
+      "British parliamentary papers; camp records"
+    ]
+  },
+  {
+    "id": "russo-japanese",
+    "title": "Russo-Japanese War",
+    "start": 1904,
+    "end": 1905,
+    "kind": "war",
+    "region": "East Asia",
+    "place": "Manchuria, Korea, and Tsushima",
+    "lat": 39.0,
+    "lon": 123.0,
+    "summary": "Japan defeated Russia on land and destroyed the Russian Baltic Fleet at Tsushima. The war showed that an Asian power could beat a European empire in modern war. Revolution shook Russia in 1905.",
+    "cost": "Siege warfare at Port Arthur and the battle of Mukden were costly. Disease and wounds filled hospitals.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1894,
+        "id": "sino-japanese-1894",
+        "note": "Japan’s earlier victory over China set up rivalry with Russia."
+      },
+      {
+        "year": 1868,
+        "id": "meiji",
+        "note": "Meiji reforms underlay Japan’s military power."
+      }
+    ],
+    "foreshadows": [
+      {
+        "year": 1914,
+        "id": "ww1",
+        "note": "Later outcome: Russia’s defeat and internal crisis formed part of the pre-1914 European picture, though 1914 had many causes."
+      }
+    ],
+    "sources": [
+      "Treaty of Portsmouth; military records"
+    ]
+  },
+  {
+    "id": "balkan-wars",
+    "title": "Balkan Wars",
+    "start": 1912,
+    "end": 1913,
+    "kind": "war",
+    "region": "Europe",
+    "place": "Balkans",
+    "lat": 41.3,
+    "lon": 21.0,
+    "summary": "Balkan states fought the Ottoman Empire, then one another. Ottoman Europe shrank to a small foothold. Borders and refugee crises left unresolved hatreds.",
+    "cost": "Civilians were expelled and killed in ethnic violence that accompanied the campaigns.",
+    "noteworthy": true,
+    "causes": [],
+    "foreshadows": [
+      {
+        "year": 1914,
+        "id": "ww1",
+        "note": "Later outcome: Balkan crises and the assassination at Sarajevo in 1914 grew out of this unsettled region."
+      }
+    ],
+    "sources": [
+      "Carnegie Endowment report on the Balkan Wars; treaties of London and Bucharest"
+    ]
+  },
+  {
+    "id": "ww1",
+    "title": "First World War",
+    "start": 1914,
+    "end": 1918,
+    "kind": "war",
+    "region": "Global",
+    "place": "Europe, Middle East, Africa, Asia, and the oceans",
+    "lat": 49.0,
+    "lon": 2.5,
+    "summary": "After the assassination of Archduke Franz Ferdinand, alliance commitments and mobilization plans turned a Balkan crisis into a world war. Germany, Austria-Hungary, and later the Ottoman Empire fought France, Russia, Britain, Serbia, Italy, Japan, and from 1917 the United States. Colonial troops fought on several fronts. The western front became a war of trenches, artillery, and attrition. Russia collapsed into revolution. Armistices in 1918 ended the fighting.",
+    "cost": "About 9–10 million military dead and millions of civilian dead from war, blockade, and related collapse. The Armenian genocide in the Ottoman Empire killed about a million Armenians. The 1918 influenza pandemic, not caused by the war alone, added a vast further toll.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1870,
+        "id": "franco-prussian",
+        "note": "German unification and the loss of Alsace-Lorraine were part of the long European background."
+      },
+      {
+        "year": 1912,
+        "id": "balkan-wars",
+        "note": "The Balkan Wars left the region unstable."
+      },
+      {
+        "year": 1914,
+        "id": "sarajevo",
+        "note": "The Sarajevo assassination was the immediate trigger."
+      }
+    ],
+    "foreshadows": [
+      {
+        "year": 1917,
+        "id": "russian-revolution",
+        "note": "Later outcome: the war brought down the Russian Empire."
+      },
+      {
+        "year": 1919,
+        "id": "versailles",
+        "note": "Later outcome: the Treaty of Versailles and related settlements tried to remake the peace."
+      },
+      {
+        "year": 1939,
+        "id": "ww2",
+        "note": "Later outcome: unfinished grievances, economic crisis, and new aggressions led to a second world war."
+      }
+    ],
+    "sources": [
+      "Official military histories; Treaty of Versailles; contemporary records of the Armenian genocide"
+    ]
+  },
+  {
+    "id": "sarajevo",
+    "title": "Assassination at Sarajevo",
+    "start": 1914,
+    "end": 1914,
+    "kind": "other",
+    "region": "Europe",
+    "place": "Sarajevo",
+    "lat": 43.86,
+    "lon": 18.41,
+    "summary": "Gavrilo Princip assassinated Archduke Franz Ferdinand and Sophie. Austria-Hungary’s ultimatum to Serbia, backed by Germany, and Russian mobilization set the July Crisis in motion.",
+    "cost": "The assassination killed two people. The war it triggered killed millions.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1912,
+        "id": "balkan-wars",
+        "note": "South Slav politics and Austro-Serbian rivalry had sharpened in the Balkan Wars."
+      }
+    ],
+    "foreshadows": [
+      {
+        "year": 1914,
+        "id": "ww1",
+        "note": "Later outcome: within weeks Europe was at war."
+      }
+    ],
+    "sources": [
+      "Habsburg and Serbian records; July Crisis documents"
+    ]
+  },
+  {
+    "id": "russian-revolution",
+    "title": "Russian Revolution and civil war",
+    "start": 1917,
+    "end": 1922,
+    "kind": "uprising",
+    "region": "Europe",
+    "place": "Russia",
+    "lat": 59.93,
+    "lon": 30.32,
+    "summary": "War strain brought down the tsar in February 1917. The Bolsheviks took power in October and left the world war at Brest-Litovsk. Civil war between Reds, Whites, national movements, and foreign intervention followed. The Soviet Union was formed in 1922.",
+    "cost": "Civil war, famine, and terror killed millions. The exact toll is disputed and very large.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1914,
+        "id": "ww1",
+        "note": "The First World War broke the imperial state."
+      }
+    ],
+    "foreshadows": [
+      {
+        "year": 1939,
+        "id": "molotov-ribbentrop",
+        "note": "Later outcome: Soviet security fears and German revisionism later met in the 1939 pact."
+      }
+    ],
+    "sources": [
+      "Soviet and anti-Bolshevik records; Brest-Litovsk treaty"
+    ]
+  },
+  {
+    "id": "versailles",
+    "title": "Treaty of Versailles",
+    "start": 1919,
+    "end": 1919,
+    "kind": "treaty",
+    "region": "Europe",
+    "place": "Versailles",
+    "lat": 48.8,
+    "lon": 2.13,
+    "summary": "The treaty with Germany imposed territorial losses, disarmament, occupation, and reparations, and assigned war guilt. The League of Nations was created. Many Germans rejected the settlement. The US Senate refused to ratify it. Other treaties dealt with Austria, Hungary, Bulgaria, and the Ottoman Empire.",
+    "cost": "The peace did not repair the human losses of 1914–18. Incomplete enforcement and economic crisis later undermined it.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1914,
+        "id": "ww1",
+        "note": "The treaty was written to settle the war."
+      }
+    ],
+    "foreshadows": [
+      {
+        "year": 1939,
+        "id": "ww2",
+        "note": "Later outcome: Hitler used resentment of Versailles, among other tools, on the road to a new war. Versailles alone did not cause 1939."
+      }
+    ],
+    "sources": [
+      "Text of the Treaty of Versailles"
+    ]
+  },
+  {
+    "id": "may-fourth",
+    "title": "May Fourth Movement",
+    "start": 1919,
+    "end": 1919,
+    "kind": "other",
+    "region": "East Asia",
+    "place": "Beijing and Chinese cities",
+    "lat": 39.9,
+    "lon": 116.4,
+    "summary": "Chinese students protested the Versailles decision to transfer German rights in Shandong to Japan. The movement widened into cultural and political change. It was not a battle, but it marked China’s place in the postwar order.",
+    "cost": "The protest itself was political. Later civil war and Japanese invasion brought the violence.",
+    "noteworthy": false,
+    "causes": [
+      {
+        "year": 1919,
+        "id": "versailles",
+        "note": "The Shandong decision at Versailles sparked the protests."
+      }
+    ],
+    "foreshadows": [
+      {
+        "year": 1937,
+        "id": "marco-polo",
+        "note": "Later outcome: Japanese expansion in China led to full-scale war in 1937."
+      }
+    ],
+    "sources": [
+      "Contemporary Chinese press; diplomatic records"
+    ]
+  },
+  {
+    "id": "irish-independence",
+    "title": "Irish War of Independence",
+    "start": 1919,
+    "end": 1921,
+    "kind": "war",
+    "region": "Europe",
+    "place": "Ireland",
+    "lat": 53.35,
+    "lon": -6.26,
+    "summary": "The Irish Republican Army fought British forces in a guerrilla war. The Anglo-Irish Treaty created the Irish Free State and left partition. Civil war followed.",
+    "cost": "Assassinations, reprisals, and burnings killed civilians as well as fighters.",
+    "noteworthy": false,
+    "causes": [],
+    "foreshadows": [],
+    "sources": [
+      "Anglo-Irish Treaty; contemporary records"
+    ]
+  },
+  {
+    "id": "mukden",
+    "title": "Mukden Incident",
+    "start": 1931,
+    "end": 1931,
+    "kind": "campaign",
+    "region": "East Asia",
+    "place": "Mukden (Shenyang), Manchuria",
+    "lat": 41.8,
+    "lon": 123.43,
+    "summary": "Japanese officers staged a railway explosion and used it to seize Manchuria. The puppet state of Manchukuo followed. The League of Nations condemned Japan, which left the League.",
+    "cost": "The occupation began a longer war in China. Civilian suffering grew as Japanese control expanded.",
+    "noteworthy": true,
+    "causes": [],
+    "foreshadows": [
+      {
+        "year": 1937,
+        "id": "marco-polo",
+        "note": "Later outcome: full-scale war between Japan and China began in 1937."
+      }
+    ],
+    "sources": [
+      "Lytton Report; Japanese and Chinese records"
+    ]
+  },
+  {
+    "id": "italy-ethiopia",
+    "title": "Italian invasion of Ethiopia",
+    "start": 1935,
+    "end": 1936,
+    "kind": "war",
+    "region": "Africa",
+    "place": "Ethiopia",
+    "lat": 9.03,
+    "lon": 38.74,
+    "summary": "Fascist Italy invaded Ethiopia. Italian forces used poison gas. The League of Nations failed to stop the conquest. Haile Selassie appealed to the League in vain.",
+    "cost": "Ethiopian soldiers and civilians were killed in battle, massacre, and gas attacks. Occupation resistance continued.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1896,
+        "id": "adwa",
+        "note": "Italy sought to reverse the defeat of 1896."
+      }
+    ],
+    "foreshadows": [
+      {
+        "year": 1939,
+        "id": "ww2",
+        "note": "Later outcome: the League’s failure encouraged further aggression by revisionist powers."
+      }
+    ],
+    "sources": [
+      "League of Nations records; Ethiopian and Italian accounts"
+    ]
+  },
+  {
+    "id": "spanish-civil-war",
+    "title": "Spanish Civil War",
+    "start": 1936,
+    "end": 1939,
+    "kind": "war",
+    "region": "Europe",
+    "place": "Spain",
+    "lat": 40.42,
+    "lon": -3.7,
+    "summary": "A military rising against the Republic became a civil war. Germany and Italy aided Franco; the Soviet Union and International Brigades aided the Republic. Guernica became a symbol of aerial bombing of civilians. Franco won in 1939.",
+    "cost": "Hundreds of thousands died in battle, bombing, and political killings on both sides.",
+    "noteworthy": true,
+    "causes": [],
+    "foreshadows": [
+      {
+        "year": 1939,
+        "id": "ww2",
+        "note": "Later outcome: the war tested weapons and alliances used soon afterward in the world war. Franco’s Spain stayed out of the world war as a belligerent."
+      }
+    ],
+    "sources": [
+      "Contemporary reports; military records"
+    ]
+  },
+  {
+    "id": "marco-polo",
+    "title": "Marco Polo Bridge Incident and war in China",
+    "start": 1937,
+    "end": 1945,
+    "kind": "war",
+    "region": "East Asia",
+    "place": "Near Beijing, then all of China",
+    "lat": 39.85,
+    "lon": 116.24,
+    "summary": "A clash near Beijing widened into full-scale war between Japan and China. Japanese forces took Nanjing and committed mass murder and rape there. Chinese Nationalist and Communist forces both fought Japan, while remaining rivals. The war merged into the Second World War.",
+    "cost": "Chinese deaths, military and civilian, are estimated in the millions, often 15–20 million or more. The Nanjing Massacre killed a very large number of civilians and prisoners; scholarly estimates vary but are in the hundreds of thousands.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1931,
+        "id": "mukden",
+        "note": "The seizure of Manchuria was a prior step in Japanese expansion."
+      }
+    ],
+    "foreshadows": [
+      {
+        "year": 1941,
+        "id": "pearl-harbor",
+        "note": "Later outcome: Japan’s wider war in Asia joined the Pacific war after Pearl Harbor."
+      }
+    ],
+    "sources": [
+      "Chinese and Japanese records; International Military Tribunal for the Far East"
+    ]
+  },
+  {
+    "id": "munich",
+    "title": "Munich Agreement",
+    "start": 1938,
+    "end": 1938,
+    "kind": "treaty",
+    "region": "Europe",
+    "place": "Munich",
+    "lat": 48.14,
+    "lon": 11.58,
+    "summary": "Britain and France agreed that Nazi Germany could annex the Sudetenland of Czechoslovakia, without Czechoslovakia at the table. The agreement bought time and is the usual example of appeasement. Germany occupied the rest of Czech lands in March 1939.",
+    "cost": "The agreement did not prevent war. Czechoslovak sovereignty was destroyed within months.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1919,
+        "id": "versailles",
+        "note": "Revision of the post-1918 borders was one German demand."
+      }
+    ],
+    "foreshadows": [
+      {
+        "year": 1939,
+        "id": "ww2",
+        "note": "Later outcome: after Prague, Britain and France guaranteed Poland. War followed in September 1939."
+      }
+    ],
+    "sources": [
+      "Text of the Munich Agreement"
+    ]
+  },
+  {
+    "id": "molotov-ribbentrop",
+    "title": "Molotov–Ribbentrop Pact",
+    "start": 1939,
+    "end": 1939,
+    "kind": "alliance",
+    "region": "Europe",
+    "place": "Moscow",
+    "lat": 55.75,
+    "lon": 37.62,
+    "summary": "Nazi Germany and the Soviet Union signed a non-aggression pact with secret protocols dividing Eastern Europe into spheres. The pact cleared the way for Germany to invade Poland without a two-front war at the start.",
+    "cost": "The pact enabled invasions of Poland and the Baltic states. It lasted until Germany invaded the Soviet Union in 1941.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1917,
+        "id": "russian-revolution",
+        "note": "Soviet leaders sought time and territory after two decades of insecurity."
+      }
+    ],
+    "foreshadows": [
+      {
+        "year": 1939,
+        "id": "ww2",
+        "note": "Later outcome: Germany invaded Poland on 1 September 1939; the Soviet Union invaded from the east on 17 September."
+      }
+    ],
+    "sources": [
+      "Text of the pact and secret protocol"
+    ]
+  },
+  {
+    "id": "ww2",
+    "title": "Second World War",
+    "start": 1939,
+    "end": 1945,
+    "kind": "war",
+    "region": "Global",
+    "place": "Europe, Asia, Africa, the Pacific, and the oceans",
+    "lat": 52.23,
+    "lon": 21.01,
+    "summary": "Germany invaded Poland on 1 September 1939. The war grew to include almost every great power. Germany conquered much of Europe, then invaded the Soviet Union in 1941. Japan attacked Pearl Harbor and European colonies in Asia. The Holocaust murdered six million Jews, alongside Roma, disabled people, Soviet prisoners, Poles, and others. Allied victory came in Europe in May 1945 and in Asia in August–September 1945 after atomic bombs on Hiroshima and Nagasaki and Soviet entry against Japan.",
+    "cost": "Total deaths are commonly estimated around 70–85 million, most of them civilians. The war included genocide, famine, strategic bombing, and occupation terror.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1919,
+        "id": "versailles",
+        "note": "The post-1918 settlement was unstable, though it was not the only cause."
+      },
+      {
+        "year": 1931,
+        "id": "mukden",
+        "note": "War in Asia began years before 1939."
+      },
+      {
+        "year": 1938,
+        "id": "munich",
+        "note": "Appeasement failed to stop German expansion."
+      },
+      {
+        "year": 1939,
+        "id": "molotov-ribbentrop",
+        "note": "The Nazi-Soviet pact preceded the invasion of Poland."
+      }
+    ],
+    "foreshadows": [
+      {
+        "year": 1945,
+        "id": "hiroshima",
+        "note": "Later outcome: atomic bombing of Hiroshima and Nagasaki helped end the war and opened the nuclear age."
+      },
+      {
+        "year": 1945,
+        "id": "un-founded",
+        "note": "Later outcome: the United Nations was founded to try to prevent another such war."
+      },
+      {
+        "year": 1947,
+        "id": "india-partition",
+        "note": "Later outcome: the war accelerated the end of European colonial empires."
+      }
+    ],
+    "sources": [
+      "Nuremberg and Tokyo trial records; official histories; Holocaust documentation"
+    ]
+  },
+  {
+    "id": "pearl-harbor",
+    "title": "Attack on Pearl Harbor",
+    "start": 1941,
+    "end": 1941,
+    "kind": "battle",
+    "region": "Americas",
+    "place": "Pearl Harbor, Hawaiʻi",
+    "lat": 21.36,
+    "lon": -157.95,
+    "summary": "Japan attacked the US Pacific Fleet and, the same day, struck British, Dutch, and American positions across the Pacific and Southeast Asia. The United States entered the world war.",
+    "cost": "About 2,400 Americans were killed at Pearl Harbor. The wider Pacific war killed millions.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1937,
+        "id": "marco-polo",
+        "note": "Japan’s war in China and US embargoes formed part of the background."
+      }
+    ],
+    "foreshadows": [
+      {
+        "year": 1945,
+        "id": "hiroshima",
+        "note": "Later outcome: the Pacific war ended after atomic bombing and Soviet entry against Japan."
+      }
+    ],
+    "sources": [
+      "US and Japanese military records"
+    ]
+  },
+  {
+    "id": "stalingrad",
+    "title": "Battle of Stalingrad",
+    "start": 1942,
+    "end": 1943,
+    "kind": "battle",
+    "region": "Europe",
+    "place": "Stalingrad (Volgograd)",
+    "lat": 48.71,
+    "lon": 44.51,
+    "summary": "Soviet forces encircled and destroyed the German Sixth Army. The battle is widely treated as a turning point on the eastern front, where most German army deaths occurred.",
+    "cost": "Combined military and civilian deaths at Stalingrad are estimated near two million. The city was ruined.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1939,
+        "id": "ww2",
+        "note": "Stalingrad was part of the German-Soviet war that began in 1941."
+      }
+    ],
+    "foreshadows": [],
+    "sources": [
+      "Soviet and German military records"
+    ]
+  },
+  {
+    "id": "hiroshima",
+    "title": "Atomic bombing of Hiroshima and Nagasaki",
+    "start": 1945,
+    "end": 1945,
+    "kind": "battle",
+    "region": "East Asia",
+    "place": "Hiroshima and Nagasaki",
+    "lat": 34.39,
+    "lon": 132.45,
+    "summary": "The United States dropped atomic bombs on Hiroshima on 6 August and Nagasaki on 9 August 1945. Japan announced surrender on 15 August. Historians still debate how the bombs, the Soviet declaration of war, and Japan’s internal politics combined to end the war.",
+    "cost": "About 110,000–210,000 people died by the end of 1945 from the two bombs, most of them civilians, with later deaths from injury and radiation. The bombings remain a moral and strategic argument, not a closed technical lesson.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1939,
+        "id": "ww2",
+        "note": "The bombs were used in the last days of the Pacific war."
+      }
+    ],
+    "foreshadows": [
+      {
+        "year": 1949,
+        "id": "soviet-bomb",
+        "note": "Later outcome: the Soviet Union tested an atomic bomb in 1949, opening a nuclear arms race."
+      },
+      {
+        "year": 1962,
+        "id": "cuban-missile",
+        "note": "Later outcome: nuclear weapons later brought the superpowers to the Cuban Missile Crisis."
+      }
+    ],
+    "sources": [
+      "US Strategic Bombing Survey; Japanese survivor records; diplomatic records of August 1945"
+    ]
+  },
+  {
+    "id": "un-founded",
+    "title": "United Nations founded",
+    "start": 1945,
+    "end": 1945,
+    "kind": "treaty",
+    "region": "Global",
+    "place": "San Francisco",
+    "lat": 37.77,
+    "lon": -122.42,
+    "summary": "Fifty states signed the UN Charter. The organization was meant to prevent another world war through collective security, law, and cooperation. The Security Council veto left enforcement dependent on great-power agreement.",
+    "cost": "The UN did not end war. It created a forum, peacekeeping, and a legal language of aggression and self-defense.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1939,
+        "id": "ww2",
+        "note": "The Charter was written in the shadow of the world war."
+      }
+    ],
+    "foreshadows": [],
+    "sources": [
+      "Charter of the United Nations"
+    ]
+  },
+  {
+    "id": "india-partition",
+    "title": "Independence and partition of India",
+    "start": 1947,
+    "end": 1947,
+    "kind": "empire",
+    "region": "South Asia",
+    "place": "India and Pakistan",
+    "lat": 28.61,
+    "lon": 77.21,
+    "summary": "British India became independent India and Pakistan. Partition displaced millions and unleashed mass communal violence. Kashmir became a lasting dispute and war.",
+    "cost": "Deaths during partition are estimated from several hundred thousand to around a million or more. Refugee numbers reached 10–15 million.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1939,
+        "id": "ww2",
+        "note": "The war weakened Britain’s ability and will to hold India."
+      }
+    ],
+    "foreshadows": [
+      {
+        "year": 1971,
+        "id": "bangladesh",
+        "note": "Later outcome: East Pakistan became Bangladesh after war in 1971."
+      }
+    ],
+    "sources": [
+      "Indian Independence Act; contemporary records of partition violence"
+    ]
+  },
+  {
+    "id": "israel-1948",
+    "title": "1948 Arab–Israeli War",
+    "start": 1948,
+    "end": 1949,
+    "kind": "war",
+    "region": "Middle East",
+    "place": "Palestine / Israel",
+    "lat": 31.78,
+    "lon": 35.23,
+    "summary": "After the UN partition plan and the end of the British Mandate, Israel declared independence. Neighboring Arab states intervened. Israel survived and expanded beyond the partition lines. Hundreds of thousands of Palestinians fled or were expelled. Armistice lines of 1949 did not become a final peace.",
+    "cost": "Military and civilian deaths on all sides numbered in the thousands. Palestinian displacement became a lasting refugee crisis.",
+    "noteworthy": true,
+    "causes": [],
+    "foreshadows": [
+      {
+        "year": 1967,
+        "id": "six-day",
+        "note": "Later outcome: the unresolved conflict led to further wars, including 1967."
+      }
+    ],
+    "sources": [
+      "UN partition resolution; armistice agreements; Israeli, Palestinian, and Arab state records"
+    ]
+  },
+  {
+    "id": "korea",
+    "title": "Korean War",
+    "start": 1950,
+    "end": 1953,
+    "kind": "war",
+    "region": "East Asia",
+    "place": "Korea",
+    "lat": 38.0,
+    "lon": 127.0,
+    "summary": "North Korea invaded South Korea. A UN force led by the United States intervened; China entered after UN forces approached the Yalu. The war ended in an armistice near the original dividing line, not a peace treaty.",
+    "cost": "Several million people died, a large share of them Korean civilians. Cities were destroyed by bombing and ground war.",
+    "noteworthy": true,
+    "causes": [],
+    "foreshadows": [],
+    "sources": [
+      "Armistice agreement; UN and national military records"
+    ]
+  },
+  {
+    "id": "dien-bien-phu",
+    "title": "Battle of Dien Bien Phu",
+    "start": 1954,
+    "end": 1954,
+    "kind": "battle",
+    "region": "Southeast Asia",
+    "place": "Dien Bien Phu, Vietnam",
+    "lat": 21.39,
+    "lon": 103.02,
+    "summary": "Viet Minh forces defeated the French garrison. France withdrew from Indochina. Vietnam was partitioned at the 17th parallel, setting the stage for later war.",
+    "cost": "The siege was costly for both sides. Civilian suffering in the wider Indochina war was already severe.",
+    "noteworthy": true,
+    "causes": [],
+    "foreshadows": [
+      {
+        "year": 1955,
+        "id": "vietnam-war",
+        "note": "Later outcome: partition and failed elections led toward the Vietnam War."
+      }
+    ],
+    "sources": [
+      "Geneva Accords 1954; French and Vietnamese records"
+    ]
+  },
+  {
+    "id": "vietnam-war",
+    "title": "Vietnam War",
+    "start": 1955,
+    "end": 1975,
+    "kind": "war",
+    "region": "Southeast Asia",
+    "place": "Vietnam, Laos, and Cambodia",
+    "lat": 16.0,
+    "lon": 108.0,
+    "summary": "After partition, communist forces in the south, backed by North Vietnam, fought the US-backed Republic of Vietnam. The United States committed large ground forces from 1965. Bombing extended into Laos and Cambodia. US forces withdrew; Saigon fell in 1975.",
+    "cost": "Vietnamese military and civilian deaths are estimated in the millions. US deaths were about 58,000. Bombing, massacres, and displacement marked the war. Cambodia’s later catastrophe had several causes, including war spillover.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1954,
+        "id": "dien-bien-phu",
+        "note": "French defeat and partition opened the next war."
+      }
+    ],
+    "foreshadows": [],
+    "sources": [
+      "Pentagon Papers; Vietnamese records; Paris Peace Accords"
+    ]
+  },
+  {
+    "id": "cuban-missile",
+    "title": "Cuban Missile Crisis",
+    "start": 1962,
+    "end": 1962,
+    "kind": "other",
+    "region": "Americas",
+    "place": "Cuba and the Caribbean",
+    "lat": 21.5,
+    "lon": -77.8,
+    "summary": "The Soviet Union placed nuclear missiles in Cuba. The United States imposed a naval quarantine. After thirteen days the missiles were withdrawn; the United States later removed missiles from Turkey. The crisis is the closest the Cold War came to nuclear war.",
+    "cost": "No battle was fought. The risk was civilizational.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1945,
+        "id": "hiroshima",
+        "note": "Nuclear weapons made a superpower clash an existential danger."
+      },
+      {
+        "year": 1949,
+        "id": "soviet-bomb",
+        "note": "A Soviet bomb had ended the US monopoly."
+      }
+    ],
+    "foreshadows": [],
+    "sources": [
+      "Kennedy and Khrushchev correspondence; ExComm records"
+    ]
+  },
+  {
+    "id": "soviet-bomb",
+    "title": "First Soviet atomic test",
+    "start": 1949,
+    "end": 1949,
+    "kind": "technology",
+    "region": "Europe",
+    "place": "Semipalatinsk, Kazakhstan",
+    "lat": 50.07,
+    "lon": 78.43,
+    "summary": "The Soviet Union tested an atomic bomb, ending the brief US nuclear monopoly. An arms race in fission and later fusion weapons followed.",
+    "cost": "The test itself was not a battle. Later tests harmed downwind communities. Nuclear deterrence rested on the threat of mass civilian death.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1945,
+        "id": "hiroshima",
+        "note": "The US bombings and monopoly spurred the Soviet program."
+      }
+    ],
+    "foreshadows": [
+      {
+        "year": 1962,
+        "id": "cuban-missile",
+        "note": "Later outcome: nuclear arsenals made the 1962 crisis possible."
+      }
+    ],
+    "sources": [
+      "Soviet and US intelligence records released later"
+    ]
+  },
+  {
+    "id": "six-day",
+    "title": "Six-Day War",
+    "start": 1967,
+    "end": 1967,
+    "kind": "war",
+    "region": "Middle East",
+    "place": "Israel, Egypt, Jordan, and Syria",
+    "lat": 31.5,
+    "lon": 34.8,
+    "summary": "Israel struck Egyptian, Jordanian, and Syrian forces and took the Sinai, Gaza, the West Bank, East Jerusalem, and the Golan Heights. Occupation of Palestinian territories became a lasting political fact.",
+    "cost": "Military deaths numbered in the thousands. A new wave of Palestinian displacement followed.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1948,
+        "id": "israel-1948",
+        "note": "The 1948 war and unresolved borders formed the background."
+      }
+    ],
+    "foreshadows": [
+      {
+        "year": 1973,
+        "id": "yom-kippur",
+        "note": "Later outcome: Egypt and Syria attacked in 1973 to reverse the 1967 result."
+      }
+    ],
+    "sources": [
+      "UN records; national military histories"
+    ]
+  },
+  {
+    "id": "yom-kippur",
+    "title": "Yom Kippur / October War",
+    "start": 1973,
+    "end": 1973,
+    "kind": "war",
+    "region": "Middle East",
+    "place": "Sinai and the Golan Heights",
+    "lat": 30.5,
+    "lon": 33.0,
+    "summary": "Egypt and Syria attacked Israeli-held territory. After early Arab gains, Israel counterattacked. An oil embargo followed. Later diplomacy led to the Camp David Accords between Egypt and Israel.",
+    "cost": "Military deaths numbered in the thousands.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1967,
+        "id": "six-day",
+        "note": "The 1967 conquests were the immediate object of the attack."
+      }
+    ],
+    "foreshadows": [],
+    "sources": [
+      "UN ceasefire resolutions; Camp David Accords later"
+    ]
+  },
+  {
+    "id": "bangladesh",
+    "title": "Bangladesh Liberation War",
+    "start": 1971,
+    "end": 1971,
+    "kind": "war",
+    "region": "South Asia",
+    "place": "East Pakistan / Bangladesh",
+    "lat": 23.81,
+    "lon": 90.41,
+    "summary": "After a Pakistani military crackdown in East Pakistan, a liberation war followed. India intervened. Bangladesh became independent. The war included mass killings of civilians.",
+    "cost": "Death toll estimates vary widely, from hundreds of thousands upward. Millions fled to India.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1947,
+        "id": "india-partition",
+        "note": "Partition created Pakistan as two wings separated by India."
+      }
+    ],
+    "foreshadows": [],
+    "sources": [
+      "Contemporary reports; Indian, Pakistani, and Bangladeshi records"
+    ]
+  },
+  {
+    "id": "soviet-afghanistan",
+    "title": "Soviet–Afghan War",
+    "start": 1979,
+    "end": 1989,
+    "kind": "war",
+    "region": "Central Asia",
+    "place": "Afghanistan",
+    "lat": 34.53,
+    "lon": 69.17,
+    "summary": "The Soviet Union intervened to support a communist government. Afghan mujahideen, aided by the United States, Pakistan, Saudi Arabia, and others, fought a long guerrilla war. Soviet forces withdrew in 1989. Civil war continued.",
+    "cost": "About a million Afghans died. Millions became refugees. The war weakened the Soviet state.",
+    "noteworthy": true,
+    "causes": [],
+    "foreshadows": [
+      {
+        "year": 2001,
+        "id": "afghanistan-2001",
+        "note": "Later outcome: after further civil war and Taliban rule, a US-led war began in 2001."
+      }
+    ],
+    "sources": [
+      "Soviet and Afghan records; UN refugee figures"
+    ]
+  },
+  {
+    "id": "iran-iraq",
+    "title": "Iran–Iraq War",
+    "start": 1980,
+    "end": 1988,
+    "kind": "war",
+    "region": "Middle East",
+    "place": "Iran and Iraq",
+    "lat": 30.5,
+    "lon": 48.0,
+    "summary": "Iraq invaded Iran. The war became a long attritional struggle with trench fighting, missile attacks on cities, and Iraqi chemical weapons. It ended without a clear victor.",
+    "cost": "Deaths are estimated from several hundred thousand to around a million. Chemical attacks killed soldiers and civilians, including at Halabja in 1988.",
+    "noteworthy": true,
+    "causes": [],
+    "foreshadows": [
+      {
+        "year": 1990,
+        "id": "gulf-war",
+        "note": "Later outcome: Iraq’s debts and ambitions after the war formed part of the background to the invasion of Kuwait."
+      }
+    ],
+    "sources": [
+      "UN reports on chemical weapons; national records"
+    ]
+  },
+  {
+    "id": "falklands",
+    "title": "Falklands / Malvinas War",
+    "start": 1982,
+    "end": 1982,
+    "kind": "war",
+    "region": "Americas",
+    "place": "Falkland Islands / Islas Malvinas",
+    "lat": -51.7,
+    "lon": -59.0,
+    "summary": "Argentina occupied the islands. Britain retook them after a short naval and land campaign. The war was fought over sovereignty of a small population and over the legitimacy of military governments.",
+    "cost": "About 900 people were killed, mostly military.",
+    "noteworthy": false,
+    "causes": [],
+    "foreshadows": [],
+    "sources": [
+      "British and Argentine military records"
+    ]
+  },
+  {
+    "id": "gulf-war",
+    "title": "Gulf War",
+    "start": 1990,
+    "end": 1991,
+    "kind": "war",
+    "region": "Middle East",
+    "place": "Kuwait and Iraq",
+    "lat": 29.38,
+    "lon": 47.99,
+    "summary": "Iraq invaded Kuwait. A US-led coalition expelled Iraqi forces. The war showed precision air power and a broad coalition. Saddam Hussein remained in power. Uprisings in Iraq were crushed.",
+    "cost": "Iraqi military deaths were high. Coalition deaths were relatively low. Kuwaiti civilians suffered occupation. Sanctions afterward harmed Iraqi civilians.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1980,
+        "id": "iran-iraq",
+        "note": "Iraq emerged from the Iran-Iraq War indebted and militarized."
+      }
+    ],
+    "foreshadows": [
+      {
+        "year": 2003,
+        "id": "iraq-2003",
+        "note": "Later outcome: unresolved conflict with Iraq led to the 2003 invasion."
+      }
+    ],
+    "sources": [
+      "UN Security Council resolutions; coalition military records"
+    ]
+  },
+  {
+    "id": "ussr-end",
+    "title": "Dissolution of the Soviet Union",
+    "start": 1991,
+    "end": 1991,
+    "kind": "empire",
+    "region": "Europe",
+    "place": "Soviet Union",
+    "lat": 55.75,
+    "lon": 37.62,
+    "summary": "The Soviet Union dissolved into independent republics. The Cold War’s bipolar military order ended. Nuclear weapons remained in several successor states before being consolidated in Russia. New wars followed in the Caucasus, Moldova, and later Ukraine.",
+    "cost": "The dissolution itself was largely political. Subsequent wars killed many.",
+    "noteworthy": true,
+    "causes": [],
+    "foreshadows": [
+      {
+        "year": 1994,
+        "id": "chechnya",
+        "note": "Later outcome: war in Chechnya began in 1994."
+      },
+      {
+        "year": 2022,
+        "id": "ukraine-2022",
+        "note": "Later outcome: Russia’s full-scale invasion of Ukraine in 2022 grew from a longer post-Soviet conflict."
+      }
+    ],
+    "sources": [
+      "Alma-Ata Protocol; contemporary records"
+    ]
+  },
+  {
+    "id": "yugoslavia",
+    "title": "Yugoslav wars",
+    "start": 1991,
+    "end": 2001,
+    "kind": "war",
+    "region": "Europe",
+    "place": "Former Yugoslavia",
+    "lat": 43.86,
+    "lon": 18.41,
+    "summary": "Yugoslavia broke apart in wars involving Slovenia, Croatia, Bosnia, and later Kosovo. Siege warfare, ethnic cleansing, and the Srebrenica genocide marked the Bosnian war. NATO intervened in Bosnia and later Kosovo.",
+    "cost": "About 130,000–140,000 people died in the 1990s wars. Srebrenica’s massacre killed about 8,000 Bosniak men and boys.",
+    "noteworthy": true,
+    "causes": [],
+    "foreshadows": [],
+    "sources": [
+      "ICTY judgments; UN records"
+    ]
+  },
+  {
+    "id": "rwanda",
+    "title": "Rwandan genocide",
+    "start": 1994,
+    "end": 1994,
+    "kind": "other",
+    "region": "Africa",
+    "place": "Rwanda",
+    "lat": -1.94,
+    "lon": 29.87,
+    "summary": "Extremist Hutu forces murdered about 800,000 Tutsi and moderate Hutu in about 100 days. The UN peacekeeping force was not given a mandate or troops to stop it. The RPF ended the genocide by military victory. The aftermath included war in Zaire/Congo.",
+    "cost": "About 800,000 people were murdered, most of them civilians, often by neighbors with machetes as well as by organized militias.",
+    "noteworthy": true,
+    "causes": [],
+    "foreshadows": [
+      {
+        "year": 1996,
+        "id": "congo-wars",
+        "note": "Later outcome: refugee flows and armed groups spilled into eastern Congo."
+      }
+    ],
+    "sources": [
+      "ICTR judgments; UN reports"
+    ]
+  },
+  {
+    "id": "chechnya",
+    "title": "Chechen wars",
+    "start": 1994,
+    "end": 2009,
+    "kind": "war",
+    "region": "Europe",
+    "place": "Chechnya",
+    "lat": 43.32,
+    "lon": 45.7,
+    "summary": "Russia fought two wars to prevent Chechen secession. Grozny was destroyed. The conflicts mixed separatism, jihadist networks, and Russian state violence.",
+    "cost": "Tens of thousands of civilians and fighters died. Grozny’s civilian population suffered bombardment.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1991,
+        "id": "ussr-end",
+        "note": "The Soviet collapse opened the secession crisis."
+      }
+    ],
+    "foreshadows": [],
+    "sources": [
+      "Human rights reports; Russian military records"
+    ]
+  },
+  {
+    "id": "congo-wars",
+    "title": "Congo wars",
+    "start": 1996,
+    "end": 2003,
+    "kind": "war",
+    "region": "Africa",
+    "place": "Democratic Republic of the Congo",
+    "lat": -4.32,
+    "lon": 15.31,
+    "summary": "After the Rwandan genocide and the fall of Mobutu, regional wars drew in many African states and armed groups. Fighting continued after formal peace deals. Resource extraction and sexual violence marked the wars.",
+    "cost": "Excess deaths, mostly from disease and hunger caused by war, are estimated in the millions. Counts are uncertain.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1994,
+        "id": "rwanda",
+        "note": "The genocide and its aftermath destabilized the Great Lakes region."
+      }
+    ],
+    "foreshadows": [],
+    "sources": [
+      "UN and IRC mortality studies; peace agreements"
+    ]
+  },
+  {
+    "id": "afghanistan-2001",
+    "title": "War in Afghanistan begins",
+    "start": 2001,
+    "end": 2021,
+    "kind": "war",
+    "region": "Central Asia",
+    "place": "Afghanistan",
+    "lat": 34.53,
+    "lon": 69.17,
+    "summary": "After the 11 September attacks, a US-led coalition overthrew the Taliban for sheltering al-Qaeda. A long insurgency followed. NATO forces withdrew in 2021 and the Taliban returned to power.",
+    "cost": "Tens of thousands of Afghan civilians and combatants died over twenty years. The war also killed coalition troops and aid workers.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1979,
+        "id": "soviet-afghanistan",
+        "note": "Earlier foreign intervention and civil war had already shattered the Afghan state."
+      }
+    ],
+    "foreshadows": [],
+    "sources": [
+      "UN casualty reports; national military records"
+    ]
+  },
+  {
+    "id": "iraq-2003",
+    "title": "Iraq War",
+    "start": 2003,
+    "end": 2011,
+    "kind": "war",
+    "region": "Middle East",
+    "place": "Iraq",
+    "lat": 33.31,
+    "lon": 44.37,
+    "summary": "A US-led coalition invaded Iraq, citing weapons of mass destruction that were not found, and overthrew Saddam Hussein. Occupation, insurgency, and sectarian civil war followed. US combat forces left in 2011.",
+    "cost": "Iraqi civilian deaths are estimated in the hundreds of thousands, depending on method. Coalition deaths numbered in the thousands.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1990,
+        "id": "gulf-war",
+        "note": "The 1991 war and later sanctions left an unresolved conflict."
+      }
+    ],
+    "foreshadows": [
+      {
+        "year": 2014,
+        "id": "isis",
+        "note": "Later outcome: state collapse and regional war helped the rise of ISIS."
+      }
+    ],
+    "sources": [
+      "Iraq Survey Group; UN and NGO casualty studies"
+    ]
+  },
+  {
+    "id": "isis",
+    "title": "Rise of ISIS and war in Iraq and Syria",
+    "start": 2011,
+    "end": 2019,
+    "kind": "war",
+    "region": "Middle East",
+    "place": "Syria and Iraq",
+    "lat": 36.2,
+    "lon": 37.16,
+    "summary": "Syria’s civil war began in 2011 after protests were met with force. ISIS seized territory in Iraq and Syria, proclaimed a caliphate, and committed mass atrocities, including against Yazidis. A coalition and local forces retook the territory by 2019. The Syrian war continued.",
+    "cost": "The Syrian war killed hundreds of thousands. ISIS atrocities included genocide findings regarding Yazidis. Displacement reached millions.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 2003,
+        "id": "iraq-2003",
+        "note": "The Iraq war and occupation formed part of the regional setting."
+      }
+    ],
+    "foreshadows": [],
+    "sources": [
+      "UN reports; national military records"
+    ]
+  },
+  {
+    "id": "crimea-2014",
+    "title": "Annexation of Crimea and war in Donbas",
+    "start": 2014,
+    "end": 2021,
+    "kind": "war",
+    "region": "Europe",
+    "place": "Crimea and eastern Ukraine",
+    "lat": 44.95,
+    "lon": 34.1,
+    "summary": "After Ukraine’s Maidan revolution, Russia seized Crimea and backed separatists in Donbas. A limited war continued for years. The Minsk agreements did not produce a lasting peace.",
+    "cost": "About 14,000 people were killed in Donbas before 2022.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1991,
+        "id": "ussr-end",
+        "note": "Post-Soviet borders and Russian claims remained unsettled."
+      }
+    ],
+    "foreshadows": [
+      {
+        "year": 2022,
+        "id": "ukraine-2022",
+        "note": "Later outcome: Russia launched a full-scale invasion of Ukraine in February 2022."
+      }
+    ],
+    "sources": [
+      "UN General Assembly resolutions; OSCE reports"
+    ]
+  },
+  {
+    "id": "ukraine-2022",
+    "title": "Russia’s full-scale invasion of Ukraine",
+    "start": 2022,
+    "end": 2026,
+    "kind": "war",
+    "region": "Europe",
+    "place": "Ukraine",
+    "lat": 50.45,
+    "lon": 30.52,
+    "summary": "Russia invaded Ukraine from several directions in February 2022, seeking to overthrow the government and seize territory. Ukraine resisted. The war became a large conventional conflict with drones, artillery, and attacks on cities and energy systems. Fighting continued into 2026.",
+    "cost": "Tens of thousands of soldiers and many civilians have been killed. Millions of Ukrainians were displaced. Exact current totals change and should be checked against current UN figures.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 2014,
+        "id": "crimea-2014",
+        "note": "The 2014 seizure of Crimea and war in Donbas preceded the full invasion."
+      }
+    ],
+    "foreshadows": [],
+    "sources": [
+      "UN human rights monitoring; national statements; ongoing reporting"
+    ]
+  },
+  {
+    "id": "songhai",
+    "title": "Songhai Empire at its height",
+    "start": 1464,
+    "end": 1591,
+    "kind": "empire",
+    "region": "Africa",
+    "place": "Gao and the Niger bend",
+    "lat": 16.27,
+    "lon": -0.04,
+    "summary": "Songhai under Sunni Ali and Askia Muhammad controlled the Niger bend and Saharan trade. Moroccan invasion with firearms broke the empire at Tondibi in 1591.",
+    "cost": "Imperial wars and later Moroccan campaigns disrupted Sahelian cities and trade.",
+    "noteworthy": false,
+    "causes": [],
+    "foreshadows": [
+      {
+        "year": 1591,
+        "id": "tondibi",
+        "note": "Later outcome: Moroccan forces defeated Songhai at Tondibi."
+      }
+    ],
+    "sources": [
+      "Tarikh al-Sudan; Leo Africanus"
+    ]
+  },
+  {
+    "id": "tondibi",
+    "title": "Battle of Tondibi",
+    "start": 1591,
+    "end": 1591,
+    "kind": "battle",
+    "region": "Africa",
+    "place": "Tondibi, near Gao",
+    "lat": 16.4,
+    "lon": -0.2,
+    "summary": "A Moroccan army with firearms defeated Songhai. The empire fragmented. Trans-Saharan politics shifted.",
+    "cost": "The battle opened a period of disorder on the Niger bend.",
+    "noteworthy": false,
+    "causes": [
+      {
+        "year": 1464,
+        "id": "songhai",
+        "note": "Songhai had been the leading Sahelian power."
+      }
+    ],
+    "foreshadows": [],
+    "sources": [
+      "Tarikh al-Sudan"
+    ]
+  },
+  {
+    "id": "anglo-powhatan",
+    "title": "Anglo-Powhatan wars",
+    "start": 1610,
+    "end": 1646,
+    "kind": "war",
+    "region": "Americas",
+    "place": "Tidewater Virginia",
+    "lat": 37.2,
+    "lon": -76.7,
+    "summary": "English colonists and the Powhatan paramount chiefdom fought intermittent wars. English settlement expanded. Native political independence in the region was broken.",
+    "cost": "War, massacre, and disease reduced Powhatan populations. English colonists also died in large numbers, especially in 1622.",
+    "noteworthy": false,
+    "causes": [],
+    "foreshadows": [],
+    "sources": [
+      "English colonial records; later ethnohistorical studies"
+    ]
+  },
+  {
+    "id": "pueblo-revolt",
+    "title": "Pueblo Revolt",
+    "start": 1680,
+    "end": 1680,
+    "kind": "uprising",
+    "region": "Americas",
+    "place": "New Mexico",
+    "lat": 35.88,
+    "lon": -106.3,
+    "summary": "Pueblo communities united to expel Spanish colonists from New Mexico for twelve years. Spain reconquered the province in the 1690s.",
+    "cost": "The revolt killed hundreds of colonists and priests. Reconquest brought further violence.",
+    "noteworthy": true,
+    "causes": [],
+    "foreshadows": [],
+    "sources": [
+      "Spanish colonial records; Pueblo oral histories"
+    ]
+  },
+  {
+    "id": "maratha",
+    "title": "Rise of the Maratha polity",
+    "start": 1674,
+    "end": 1680,
+    "kind": "empire",
+    "region": "South Asia",
+    "place": "Western Deccan",
+    "lat": 18.52,
+    "lon": 73.86,
+    "summary": "Shivaji crowned himself and built a Maratha state that challenged Mughal power through forts, cavalry, and revenue control. Later Maratha confederacies became the leading Indian military power before British expansion.",
+    "cost": "Deccan wars between Mughals, Marathas, and sultanates lasted decades and burdened rural populations.",
+    "noteworthy": false,
+    "causes": [],
+    "foreshadows": [
+      {
+        "year": 1761,
+        "id": "panipat-1761",
+        "note": "Later outcome: Ahmad Shah Durrani defeated a Maratha army at Panipat in 1761."
+      }
+    ],
+    "sources": [
+      "Maratha bakhars; Mughal chronicles"
+    ]
+  },
+  {
+    "id": "panipat-1761",
+    "title": "Third Battle of Panipat",
+    "start": 1761,
+    "end": 1761,
+    "kind": "battle",
+    "region": "South Asia",
+    "place": "Panipat, India",
+    "lat": 29.39,
+    "lon": 76.97,
+    "summary": "Ahmad Shah Durrani defeated the Maratha confederacy. The battle checked Maratha expansion northward and left Indian polities divided on the eve of deeper British intervention.",
+    "cost": "Maratha losses were very heavy. Afghan forces also suffered and soon withdrew.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1674,
+        "id": "maratha",
+        "note": "Maratha power had grown for nearly a century."
+      }
+    ],
+    "foreshadows": [
+      {
+        "year": 1757,
+        "id": "plassey",
+        "note": "Earlier outcome: the East India Company had already taken power in Bengal in 1757."
+      }
+    ],
+    "sources": [
+      "Persian and Maratha accounts"
+    ]
+  },
+  {
+    "id": "qing-taiwan",
+    "title": "Qing conquest of Taiwan",
+    "start": 1683,
+    "end": 1683,
+    "kind": "campaign",
+    "region": "East Asia",
+    "place": "Taiwan",
+    "lat": 23.0,
+    "lon": 120.2,
+    "summary": "Qing forces defeated the Zheng regime on Taiwan. The island was brought under Qing administration.",
+    "cost": "The campaign closed the last major Ming loyalist base.",
+    "noteworthy": false,
+    "causes": [
+      {
+        "year": 1644,
+        "id": "qing-ming",
+        "note": "Taiwan had remained outside Qing control after the mainland conquest."
+      }
+    ],
+    "foreshadows": [],
+    "sources": [
+      "Qing records"
+    ]
+  },
+  {
+    "id": "tupac-amaru",
+    "title": "Rebellion of Túpac Amaru II",
+    "start": 1780,
+    "end": 1782,
+    "kind": "uprising",
+    "region": "Americas",
+    "place": "Andes, Peru",
+    "lat": -13.53,
+    "lon": -71.97,
+    "summary": "José Gabriel Condorcanqui, taking the name Túpac Amaru II, led a large Andean uprising against Spanish colonial rule. The revolt was crushed with exemplary executions.",
+    "cost": "Tens of thousands died in the rising and its suppression.",
+    "noteworthy": true,
+    "causes": [],
+    "foreshadows": [],
+    "sources": [
+      "Spanish colonial records; later Andean histories"
+    ]
+  },
+  {
+    "id": "musket-wars",
+    "title": "Musket Wars in New Zealand",
+    "start": 1807,
+    "end": 1840,
+    "kind": "war",
+    "region": "Oceania",
+    "place": "New Zealand",
+    "lat": -38.0,
+    "lon": 176.0,
+    "summary": "Māori iwi fought a series of wars after muskets entered local politics. Population loss and displacement were severe. The wars form part of the background to later treaties and the New Zealand Wars.",
+    "cost": "Deaths are estimated in the tens of thousands, a large share of the Māori population.",
+    "noteworthy": true,
+    "causes": [],
+    "foreshadows": [
+      {
+        "year": 1845,
+        "id": "nz-wars",
+        "note": "Later outcome: wars between Māori and the Crown followed in the 1840s–1870s."
+      }
+    ],
+    "sources": [
+      "Māori oral histories; missionary and colonial records"
+    ]
+  },
+  {
+    "id": "nz-wars",
+    "title": "New Zealand Wars",
+    "start": 1845,
+    "end": 1872,
+    "kind": "war",
+    "region": "Oceania",
+    "place": "New Zealand",
+    "lat": -38.7,
+    "lon": 176.1,
+    "summary": "Māori and British Crown forces fought over sovereignty, land, and the meaning of the Treaty of Waitangi. Confiscation of land followed many campaigns.",
+    "cost": "Several thousand people died. Land loss had longer effects than the battle deaths.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1807,
+        "id": "musket-wars",
+        "note": "Earlier musket wars had already changed Māori military politics."
+      }
+    ],
+    "foreshadows": [],
+    "sources": [
+      "Treaty of Waitangi; colonial military records; Waitangi Tribunal reports"
+    ]
+  },
+  {
+    "id": "mahdist",
+    "title": "Mahdist War in Sudan",
+    "start": 1881,
+    "end": 1899,
+    "kind": "war",
+    "region": "Africa",
+    "place": "Sudan",
+    "lat": 15.5,
+    "lon": 32.56,
+    "summary": "Muhammad Ahmad proclaimed himself the Mahdi and overthrew Egyptian-Ottoman rule, taking Khartoum in 1885. An Anglo-Egyptian army under Kitchener reconquered Sudan, winning at Omdurman in 1898 with machine guns against Mahdist charges.",
+    "cost": "The wars killed large numbers. Omdurman showed the lethality of industrial firepower against massed attack.",
+    "noteworthy": true,
+    "causes": [],
+    "foreshadows": [],
+    "sources": [
+      "British military records; Sudanese accounts"
+    ]
+  },
+  {
+    "id": "mexican-revolution",
+    "title": "Mexican Revolution",
+    "start": 1910,
+    "end": 1920,
+    "kind": "war",
+    "region": "Americas",
+    "place": "Mexico",
+    "lat": 19.43,
+    "lon": -99.13,
+    "summary": "A revolt against Porfirio Díaz became a decade of civil war among revolutionary factions. The 1917 constitution promised land and labor reform. The war remade the Mexican state.",
+    "cost": "Deaths are estimated around one to two million, including civilians.",
+    "noteworthy": true,
+    "causes": [],
+    "foreshadows": [],
+    "sources": [
+      "1917 Constitution; revolutionary records"
+    ]
+  },
+  {
+    "id": "armenian-genocide",
+    "title": "Armenian genocide",
+    "start": 1915,
+    "end": 1916,
+    "kind": "other",
+    "region": "Middle East",
+    "place": "Ottoman Empire",
+    "lat": 39.0,
+    "lon": 41.0,
+    "summary": "The Ottoman government deported and murdered Armenians during the First World War. Assyrians and Greeks also suffered mass violence. Recognition of the events as genocide is the position of many historians and states; Turkey disputes that designation.",
+    "cost": "About one million Armenians died. Survivors were scattered.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1914,
+        "id": "ww1",
+        "note": "The genocide took place during the world war."
+      }
+    ],
+    "foreshadows": [],
+    "sources": [
+      "Contemporary diplomatic reports; survivor testimony; later historical studies"
+    ]
+  },
+  {
+    "id": "nanjing",
+    "title": "Nanjing Massacre",
+    "start": 1937,
+    "end": 1938,
+    "kind": "other",
+    "region": "East Asia",
+    "place": "Nanjing, China",
+    "lat": 32.06,
+    "lon": 118.8,
+    "summary": "After taking Nanjing, Japanese forces murdered civilians and prisoners of war and committed mass rape. The International Military Tribunal for the Far East treated the atrocities as proven. Death-toll estimates vary; a common scholarly range is in the hundreds of thousands over several weeks.",
+    "cost": "Civilians and disarmed soldiers were the victims. The massacre is one of the best-documented atrocities of the war in China.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1937,
+        "id": "marco-polo",
+        "note": "Nanjing fell during the first months of full-scale war."
+      }
+    ],
+    "foreshadows": [],
+    "sources": [
+      "IMTFE judgment; contemporaneous foreign witnesses; Chinese records"
+    ]
+  },
+  {
+    "id": "holocaust",
+    "title": "The Holocaust",
+    "start": 1941,
+    "end": 1945,
+    "kind": "other",
+    "region": "Europe",
+    "place": "German-occupied Europe",
+    "lat": 50.03,
+    "lon": 19.2,
+    "summary": "Nazi Germany and collaborators murdered six million Jews in ghettos, shooting pits, and extermination camps. The genocide was planned, industrial, and continental. Other groups, including Roma and Sinti, disabled people, Soviet prisoners, and Poles, were also murdered in large numbers.",
+    "cost": "Six million Jewish victims is the standard scholarly figure. The Holocaust is central to any honest history of the Second World War.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1939,
+        "id": "ww2",
+        "note": "The genocide unfolded under cover of the world war."
+      }
+    ],
+    "foreshadows": [
+      {
+        "year": 1945,
+        "id": "un-founded",
+        "note": "Later outcome: postwar law, including the Genocide Convention, was written in response to these crimes."
+      }
+    ],
+    "sources": [
+      "Nuremberg records; camp documentation; survivor testimony"
+    ]
+  },
+  {
+    "id": "cuban-revolution",
+    "title": "Cuban Revolution",
+    "start": 1953,
+    "end": 1959,
+    "kind": "uprising",
+    "region": "Americas",
+    "place": "Cuba",
+    "lat": 21.5,
+    "lon": -77.8,
+    "summary": "Fidel Castro’s movement overthrew Fulgencio Batista. The new government aligned with the Soviet Union, leading toward the Bay of Pigs and the Missile Crisis.",
+    "cost": "The revolutionary war’s death toll was modest compared with later Cold War crises it helped produce.",
+    "noteworthy": false,
+    "causes": [],
+    "foreshadows": [
+      {
+        "year": 1962,
+        "id": "cuban-missile",
+        "note": "Later outcome: Cuba became the site of the 1962 missile crisis."
+      }
+    ],
+    "sources": [
+      "Cuban and US records"
+    ]
+  },
+  {
+    "id": "algerian-war",
+    "title": "Algerian War of Independence",
+    "start": 1954,
+    "end": 1962,
+    "kind": "war",
+    "region": "Africa",
+    "place": "Algeria",
+    "lat": 36.75,
+    "lon": 3.06,
+    "summary": "The FLN fought France for independence. The war included guerrilla attacks, torture, and French counterinsurgency. Algeria became independent in 1962. The war split French politics and ended the Fourth Republic.",
+    "cost": "Algerian deaths, civilian and military, numbered in the hundreds of thousands. French and pied-noir deaths were also substantial.",
+    "noteworthy": true,
+    "causes": [],
+    "foreshadows": [],
+    "sources": [
+      "Évian Accords; French and Algerian records"
+    ]
+  },
+  {
+    "id": "iran-1979",
+    "title": "Iranian Revolution",
+    "start": 1979,
+    "end": 1979,
+    "kind": "uprising",
+    "region": "Middle East",
+    "place": "Iran",
+    "lat": 35.69,
+    "lon": 51.39,
+    "summary": "A revolutionary coalition overthrew the Shah. An Islamic Republic followed. The revolution remade Middle Eastern politics and was soon followed by the Iran-Iraq War and the US embassy hostage crisis.",
+    "cost": "Revolutionary violence and later war killed many. The revolution itself was primarily a political upheaval.",
+    "noteworthy": false,
+    "causes": [],
+    "foreshadows": [
+      {
+        "year": 1980,
+        "id": "iran-iraq",
+        "note": "Later outcome: Iraq invaded Iran in 1980."
+      }
+    ],
+    "sources": [
+      "Contemporary records"
+    ]
+  },
+  {
+    "id": "gulf-tanker",
+    "title": "Tanker War and late Cold War Gulf crises",
+    "start": 1984,
+    "end": 1988,
+    "kind": "war",
+    "region": "Middle East",
+    "place": "Persian Gulf",
+    "lat": 26.5,
+    "lon": 52.0,
+    "summary": "During the Iran-Iraq War, both sides attacked shipping. The United States and other navies intervened to protect tankers. The episode showed how a regional war could threaten global energy routes.",
+    "cost": "Merchant sailors were killed. The USS Vincennes shot down an Iranian civilian airliner in 1988, killing 290 people.",
+    "noteworthy": false,
+    "causes": [
+      {
+        "year": 1980,
+        "id": "iran-iraq",
+        "note": "The Tanker War was an extension of the Iran-Iraq War."
+      }
+    ],
+    "foreshadows": [],
+    "sources": [
+      "Naval records; ICAO report on Iran Air 655"
+    ]
+  },
+  {
+    "id": "first-intifada",
+    "title": "First Intifada",
+    "start": 1987,
+    "end": 1993,
+    "kind": "uprising",
+    "region": "Middle East",
+    "place": "West Bank and Gaza",
+    "lat": 31.9,
+    "lon": 35.2,
+    "summary": "A Palestinian uprising against Israeli occupation began in 1987. It mixed protest, strikes, and violence. The Oslo Accords of 1993 followed, without producing a final settlement.",
+    "cost": "Hundreds of Palestinians and dozens of Israelis were killed. The political effects outlasted the casualty count.",
+    "noteworthy": false,
+    "causes": [
+      {
+        "year": 1967,
+        "id": "six-day",
+        "note": "The occupation after 1967 was the setting of the uprising."
+      }
+    ],
+    "foreshadows": [],
+    "sources": [
+      "Contemporary reports; Oslo Accords"
+    ]
+  },
+  {
+    "id": "gaza-2023",
+    "title": "Israel–Hamas war",
+    "start": 2023,
+    "end": 2026,
+    "kind": "war",
+    "region": "Middle East",
+    "place": "Gaza, Israel, and the wider region",
+    "lat": 31.5,
+    "lon": 34.47,
+    "summary": "On 7 October 2023 Hamas and other armed groups attacked Israel, killing about 1,200 people and taking hostages. Israel’s subsequent war in Gaza killed tens of thousands of Palestinians, most of them civilians according to Gaza health authorities and UN assessments, and destroyed much of the territory. Fighting and related violence spread to Lebanon, the Red Sea, and Iran-Israel exchanges. The war continued to shape the region into 2026.",
+    "cost": "Israeli deaths on 7 October and afterward, and Palestinian deaths in Gaza, are documented by official and UN sources. Casualty figures should be checked against current reporting; they are large and politically contested in presentation, not in the fact of mass civilian harm.",
+    "noteworthy": true,
+    "causes": [
+      {
+        "year": 1948,
+        "id": "israel-1948",
+        "note": "The war sits inside the longer Israeli-Palestinian conflict."
+      }
+    ],
+    "foreshadows": [],
+    "sources": [
+      "UN OCHA reports; Israeli official figures; ongoing reporting"
+    ]
+  },
+  {
+    "id": "sahel-jhad",
+    "title": "Sahel insurgencies",
+    "start": 2012,
+    "end": 2026,
+    "kind": "war",
+    "region": "Africa",
+    "place": "Mali, Burkina Faso, Niger, and neighbors",
+    "lat": 16.0,
+    "lon": -3.0,
+    "summary": "After the Libyan war and a Tuareg rebellion, jihadist insurgencies spread across the central Sahel. Coups, French and later other foreign deployments, and Russian-linked forces followed. Civilians faced attacks from insurgents and abuses by state forces.",
+    "cost": "Thousands of civilians have been killed. Displacement is large. Figures change yearly.",
+    "noteworthy": false,
+    "causes": [],
+    "foreshadows": [],
+    "sources": [
+      "UN and ACLED reporting"
+    ]
+  },
+  {
+    "id": "libya-2011",
+    "title": "Libyan civil war and NATO intervention",
+    "start": 2011,
+    "end": 2011,
+    "kind": "war",
+    "region": "Africa",
+    "place": "Libya",
+    "lat": 32.89,
+    "lon": 13.19,
+    "summary": "An uprising against Muammar Gaddafi became a civil war. NATO intervened under a UN mandate to protect civilians. Gaddafi was killed. Libya then fragmented among armed groups.",
+    "cost": "Thousands died in 2011. Later fragmentation produced further war and a migration crisis.",
+    "noteworthy": false,
+    "causes": [],
+    "foreshadows": [
+      {
+        "year": 2012,
+        "id": "sahel-jhad",
+        "note": "Later outcome: weapons and fighters from Libya fed instability in the Sahel."
+      }
+    ],
+    "sources": [
+      "UN Security Council resolutions; contemporary reporting"
+    ]
+  }
+]
