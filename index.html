@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The History and Art of War</title>
+  <meta name="description" content="A year-by-year world map of wars, borders, and noteworthy events, with notes on how warfare and strategy developed.">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./css/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#/">
+        <span class="brand-mark" aria-hidden="true">W</span>
+        <span class="brand-text">
+          <span class="brand-kicker">A research reading</span>
+          <span class="brand-title">The History and Art of War</span>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#/" data-nav="map">Year map</a>
+        <a href="#/history" data-nav="history">History</a>
+        <a href="#/art" data-nav="art">Art of war</a>
+        <a href="#/syntheses" data-nav="syntheses">Syntheses</a>
+        <a href="#/concepts" data-nav="concepts">Concepts</a>
+        <a href="#/entities" data-nav="entities">Thinkers</a>
+        <a href="#/sources" data-nav="sources">Sources</a>
+        <a href="#/about" data-nav="about">About</a>
+      </nav>
+      <form class="header-search" role="search" id="header-search-form">
+        <label class="sr-only" for="header-search-input">Search notes and events</label>
+        <input type="search" id="header-search-input" placeholder="Search…" autocomplete="off">
+      </form>
+    </div>
+  </header>
+  <main id="main-content" tabindex="-1">
+    <noscript>
+      <div class="empty-state">This site needs JavaScript to draw the year map and open the research notes. The built files remain on this server.</div>
+    </noscript>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-note">War is treated as a historical fact with a human cost. Borders before the modern state are uncertain. No analytics, cookies, or third-party scripts.</p>
+      <p class="footer-note"><a href="https://github.com/AColyer13/history-and-art-of-war">Source repository</a></p>
+    </div>
+  </footer>
+  <script src="./data.js"></script>
+  <script src="./js/map.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>
